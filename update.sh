@@ -13,14 +13,21 @@
 # still regenerated and merged. The skipped app keeps its previously
 # generated apps.json, so it stays in all-apps.json. The script still exits 0
 # (a failed step would stop the workflow before it commits) and prints which
-# apps were skipped in the job summary. Use it for manual runs; the scheduled
-# runs fail loudly.
+# apps were skipped in the job summary.
+#
+# Skipping is the default since 2026-11-30: QuinnTang74/3106's repo (and the
+# whole account) was deleted, and as the alphabetically first app it aborted
+# every scheduled run for all 30 apps. Set SKIP_FAILURES=0 in the environment
+# to restore the old fail-loud behaviour.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
-skip_failures="${SKIP_FAILURES:-}"
+skip_failures="${SKIP_FAILURES:-1}"
+if [[ "$skip_failures" == "0" ]]; then
+  skip_failures=""
+fi
 target=""
 
 while [[ $# -gt 0 ]]; do
