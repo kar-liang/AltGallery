@@ -16,11 +16,11 @@
       "tintColor": "#D0E0F0",
       "versions": [
         {
-          "version": "1.0.38",
-          "date": "2026-11-24T06:26:10Z",
-          "localizedDescription": "**返回手势**\n- 所有二级页面都能从页面任意位置右滑返回，不再只认屏幕边缘；手指在进度条、滑块上拖动时不会误触返回（#4）\n- 在视频页的播放器上从边缘右滑也能直接返回\n\n**修复**\n- 进入竖屏刷视频后偶尔卡住、播放器点击没反应的问题；竖屏入口按钮不再需要点两次\n- 视频简介里的链接现在能正常打开\n- 页面返回结束后若还有画面留在屏幕上，会自动清理\n\n**界面缩放**\n- 界面缩放现在只缩放页面内容，底部标签栏、顶部导航栏和工具栏保持系统原本大小\n- iPhone Duo：开启界面缩放后，外屏的标签栏和工具栏仍会放在状态栏旁的侧边列，不再跑到顶部和底部\n\n**iPhone Duo**\n- 外屏打开动态详情、评论区、私信等页面时，内容不再挤在左边\n\n**iPad**\n- 全屏播放时右下角新增退出全屏按钮\n- 首页刷新后「新推荐看完了」提示独占一行，不再占一个视频卡片的位置，上下两批推荐各自对齐\n\n附件为未签名 IPA，需要自行签名安装",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.38/LiLite-1.0.38-unsigned.ipa",
-          "size": 27008027,
+          "version": "1.0.50",
+          "date": "2026-11-29T10:12:39Z",
+          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片上的玻璃块，两端与卡片对齐；半折时左右各对齐自己那一半。\n- iPhone Duo 外屏：「我的」页头像和名字不再随顶栏收起、展开跳动。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+          "size": 29162122,
           "minOSVersion": "17.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.liuliuya.PiliNative",
-      "title": "轻哩 1.0.38 · 24 Nov 2026",
-      "identifier": "轻哩-release-v1.0.38",
-      "caption": "轻哩 1.0.38 is available.",
-      "date": "2026-11-24T06:26:10Z",
+      "title": "轻哩 1.0.50 · 29 Nov 2026",
+      "identifier": "轻哩-release-v1.0.50",
+      "caption": "轻哩 1.0.50 is available.",
+      "date": "2026-11-29T10:12:39Z",
       "tintColor": "#D0E0F0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.38"
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.50"
     }
   ]
 }

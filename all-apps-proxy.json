@@ -113,11 +113,11 @@
       "tintColor": "#124EB3",
       "versions": [
         {
-          "version": "2.7.0",
-          "date": "2026-11-22T04:50:04Z",
-          "localizedDescription": "### 🔄 更新内容\n\n## 2.7.0 更新\n\n## 新增\n\n- 在数据源弹窗右上角点击文件按钮支持导入播放本地视频进行播放\n- android(ExoPlayer)、ios(AVPlayer)原生播放器支持超分辨效率挡\n- 字体库支持多线路下载资源\n\n## 优化\n\n- 优化播放器亮度、音量调节ui效果\n\n## 修复\n\n- 修复切换播放源时没有立即结束当前正在播放的视频\n- 修复播放器亮度、音量调节ui抖动问题\n- 修复Linux平台在NVIDIA上窗口画面偏移问题\n\n---\n\n### 📦 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
-          "downloadURL": "https://gh-proxy.com/https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
-          "size": 29735422,
+          "version": "2.7.1",
+          "date": "2026-11-29T12:08:42Z",
+          "localizedDescription": "## 更新内容\n\n## 2.7.1 更新\n\n## 新增\n\n- 播放页设置中新增播放器状态信息展示\n- 联网情况下播放下载的视频时也支持自动标记剧集观看状态 #135\n- 页面设置不在提供退回旧布局样式按钮\n- 播放页选择本地视频时只显示支持的视频文件\n\n## 优化\n\n- 全面优化下拉菜单动画效果\n- 优化番剧详情页头部信息布局\n- 调整详情页的吐槽按钮至吐槽列表位置\n- 优化收藏番剧状态的局部刷新范围避免整页刷新\n- 优化播放页推荐卡片内容布局溢出\n- 视频解析失败或播放错误会在播放器内显示，不在使用提示框展示\n- 优化用户收藏页面的整体布局\n- 改进字体库布局内容表现会更明确\n- 改进弹幕设置页面布局，更加清晰的分类效果\n- 改善设置页整体布局样式\n- 改进数据源弹窗的配色对比\n\n## 修复\n\n- 修复弹幕设置弹窗的密集模式按钮点击后ui未更新刷新问题\n- 修复mpv、mdk播放器内核切换数据源时没有立即清理播放画面问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "downloadURL": "https://gh-proxy.com/https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+          "size": 29762308,
           "minOSVersion": "13.0"
         }
       ]
@@ -237,11 +237,11 @@
       "tintColor": "#60C0F0",
       "versions": [
         {
-          "version": "2.2.9",
-          "date": "2026-11-24T00:07:31Z",
-          "localizedDescription": "# HGhubX v2.2.9\n\n重点修复 Android WebView 播放页合成器闪烁问题，并升级「我的收藏」单图标追剧状态筛选与频道/标签结果页指标排序；覆盖 Windows、macOS、Linux、Android 与 iOS 标准版。\n\n## 新增与优化\n1. **「我的收藏 → 短剧」单图标追剧状态筛选与底栏快捷复位（#243）**：收藏短剧右上角合并为单图标筛选胶囊，点击展开「追剧状态」菜单并展示「在追剧」「连载中」「已完结」及各自数量（三类允许重叠，按更新时间倒序稳定排列）；卡片统一只保留单个左上角角标随分类切换（「未看 N 集」/「更新至 N 集」/「全 N 集」）；移动端再次点击底栏激活中的「我的」可一键复位回「我的收藏 / 短剧 / 全部收藏」并回到顶部。\n2. **分类频道与标签结果页指标排序（#244）**：原创、AI 短剧、AI 漫剧频道及标签结果页短剧区块右侧新增排序入口，支持按「点赞数」「收藏数」「播放数」「评分」降序/升序切换（再次点击当前指标反转方向，切 Tab 保留当前指标），通过 `jsonOnly` 抓取完整结果并按 20 条渐进渲染，不影响标签页吃瓜帖。\n\n## 修复\n1. **Android 播放页画面闪烁与瓦片异常（#240、#242）**：针对 Android WebView（Skia/Viz）在硬件 `<video>` 上方叠加高半径模糊与持久动画层引发的闪烁问题，在 `.plat-android` 播放页关闭压在视频上的 `backdrop-filter`（改用等价半透明深色底），移除被遮盖的 `blur-3xl` 与未缩放时的 3D `translate3d`，仅在活跃条目渲染 `FeedItemChrome` 且仅缩放态挂载还原胶囊；Android 端「微光效果」改用 `8×5` 画布按 `250ms` 采样配合 GPU 双线性放大替代全屏 `filter: blur(44px)`；`LayerBox` 动画结束后立即移除入场动画类与过渡阴影，Android 进入 `feed` 栈页跳过变换/透明度入场动画。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb`；Android 标准版按 ABI 提供已签名 APK（`versionCode=2002009`）；iOS 提供未签名 `.ipa`（需自行签名安装）。\n- 覆盖安装保留本机收藏、观看记录、界面语言、线路与内容偏好；Android TV 版（`com.hghubx.tv`）独立沿用 `tv-v2.2.4` 发布。\n\n## 致谢\n- 感谢 @makisekurisu-jp 贡献 #243 收藏页单图标追剧状态筛选与 #244 频道/标签指标排序。\n- 感谢 @zxsos 定位修复 #240/#242 Android 播放页合成器闪烁问题并完成本轮 PR 审查、冲突整合与版本发布校验。\n\n## 验证\n- 合入后本地严检：`make check`（Rust `118 passed; 0 failed; 4 ignored`、`pnpm build` 三套 `tsc` + Vite 构建、814 项 i18n 键校验、202 条文档链接、代码尺寸预算及 `release-check: ok 2.2.9, android versionCode=2002009`）、`pnpm test:smoke`（17/17 套件通过）、`node scripts/test-playback.mjs`（10/10 场景通过）以及 TV 兼容性验证 `make test-tv` + `node scripts/test-tv-remote.mjs`（14/14 场景通过）全部通过。\n- PR #242、#243、#244 均在 GitHub Actions 审查检查（8/8）全绿通过后合入；各平台正式产物由 `v2.2.9` 标签触发的 GitHub Actions `Release` 工作流构建并校验。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v2.2.9/HGhubX_2.2.9_ios.ipa",
-          "size": 4009527,
+          "version": "3.2.1",
+          "date": "2026-11-29T15:39:47Z",
+          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+          "size": 5324985,
           "minOSVersion": "15.0"
         }
       ]
@@ -353,11 +353,11 @@
       "tintColor": "#E01F2D",
       "versions": [
         {
-          "version": "1.4.1",
-          "date": "2026-10-30T13:43:14Z",
-          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.1`\n- Commit: `09713edb847a0f0a3515a34f779cc630d4fe5985`\n- Build: `148`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`09713edb847a0f0a3515a34f779cc630d4fe5985`\n- 构建编号：`148`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 首页每日推荐等快捷入口默认使用更小的紧凑卡片，可在通用设置中切换大小\n- 新增首页推荐、音乐库和歌单信息自动缓存，再次打开时优先显示已有内容，网络刷新失败时保留缓存\n- 修复了播放队列中播放模式控件吸顶切换时，歌曲列表和滚动指示条位置跳动的问题（感谢 @Fab1e2000）\n\n## English\n\n- Home shortcuts, including Daily Recommendations, now use smaller cards by default, with a compact layout toggle in General settings\n- Added automatic caching for home recommendations, library lists, and playlist details, with cached content shown first and preserved when network refreshes fail\n- Fixed jumps in the song list and scroll indicator when playback mode controls pin or unpin at the top of the queue (thanks to @Fab1e2000)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.4.1/MeloX-iOS-unsigned.ipa",
-          "size": 30440912,
+          "version": "1.5.0",
+          "date": "2026-11-28T15:34:29Z",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.5.0`\n- Commit: `4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- Build: `178`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.5.0`\n- Commit：`4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- 构建编号：`178`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了「本地音乐」，可批量导入音频离线播放，也可扫描文件夹及其子目录，在原位置播放歌曲。再次扫描可更新曲库，支持按歌名、歌手或专辑搜索\n- 增加了本地歌词，可读取音频内嵌歌词或手动指定歌词文件，扫描的歌曲还会自动匹配同目录的同名歌词。LRC 随播放逐行高亮，TTML 支持逐词同步，TXT 可滚动阅读\n- 增加了自定义歌词源，支持通过 HTTPS 地址模板获取 LRC、TTML 或 JSON 歌词，并在歌词设置中切换来源\n- 增加了音乐源插件，可在通用设置中导入、配置和启用 .meisource 插件，搜索时可切换到内置的 QQ 音乐或 iTunes 试听源\n- 增加了歌单手动排序，可拖动调整音乐库中的歌单或自建歌单中的歌曲顺序，保存后同步到网易云音乐\n- 增加了 melox:// 跳转链接，可直接打开歌曲、歌单、专辑或歌手详情，例如 melox://song/186016\n- 增加了 iPad 原生侧栏和宽窗口底部播放条。侧栏可直接访问搜索、音乐库分类和账号，播放条可直接打开歌词或队列（感谢 @wobuhui666）\n- 增加了 iPad 歌单、榜单和专辑详情页的分栏布局，封面和简介并排显示，下方展示整宽歌曲列表（感谢 @wobuhui666）\n- 增加了适配 iPad 窗口宽度的卡片布局，首页推荐和音乐库网格随窗口调整，发现页的推荐竖卡与下方歌单网格对齐（感谢 @wobuhui666）\n- 增加了 iPad 全屏播放器对分屏和窗口旋转的适配，封面、歌词与队列随可用空间调整（感谢 @wobuhui666）\n- 增加了「一起听」的本机随机播放、单曲循环和列表循环选项（感谢 @Ranco7）\n- 增加了「混合播放」设置，开启后可同时听到音乐和其他 App 的声音（感谢 @Ranco7）\n- 增加了「搜索」标签的快捷输入功能，再次点按即可直接输入关键词\n- 修改了制作团队与歌手详情页的 UI，使其更贴合 Apple Music\n- 修复了快速拖动播放进度条时反复缓冲、播放卡顿的问题\n- 修复了 iOS「音乐」与「发现」内容重复的问题。「音乐」提供新歌与新碟，「发现」保留分类歌单和排行榜\n- 修复了深色播放器中歌词分享按钮的文字和图标不可见的问题\n- 修复了「一起听」切歌后进度跳回、本机播放操作偶尔未同步，以及更新歌单时重复执行旧播放指令的问题（感谢 @Ranco7）\n- 修复了播放地址暂时获取失败时立即提示歌曲不可播放的问题，现在会先自动重试（感谢 @Ranco7）\n\n## English\n\n- Added Local Music. Import audio files for offline playback or scan a folder and its subfolders to play tracks in place. Rescan to update the library, or search it by title, artist, or album\n- Added local lyrics. Scanned tracks can use a matching lyrics file, and any local track can use embedded lyrics or a file you choose. LRC highlights by line, TTML supports word timing, and plain-text lyrics can be scrolled\n- Added custom lyrics sources that fetch LRC, TTML, or JSON lyrics using HTTPS URL templates. Switch sources in Lyrics settings\n- Added music source plugins. Import, configure, and enable .meisource files in General settings, or select the built-in QQ Music or iTunes Previews source in Search\n- Added manual ordering for library playlists and tracks in playlists you created. Drag to reorder, then save to sync with NetEase Cloud Music\n- Added melox:// links to open songs, playlists, albums, and artists directly, such as melox://song/186016\n- Added a native iPad sidebar with shortcuts to Search, library categories, and the account. The playback bar in wide windows opens lyrics or the queue directly (thanks to @wobuhui666)\n- Added a split header on iPad playlist, chart, and album pages, with artwork beside the description and a full-width track list below (thanks to @wobuhui666)\n- Added adaptive layouts for iPad Home recommendations and library grids. Portrait recommendation cards on Discover align with the playlist grid as the window changes width (thanks to @wobuhui666)\n- Added iPad player layouts for Split View and rotation. Artwork, lyrics, and the queue resize to fit the available space (thanks to @wobuhui666)\n- Added local shuffle, repeat-one, and repeat-all options to Listen Together (thanks to @Ranco7)\n- Added a Mix playback setting to play music alongside audio from other apps (thanks to @Ranco7)\n- Added a shortcut to start typing by tapping the Search tab again\n- Updated the song credits and artist pages to more closely match the design of Apple Music\n- Fixed repeated buffering and playback stutter when scrubbing quickly\n- Fixed Music and Discover showing the same content on iOS. Music now features new songs and albums, while Discover offers playlists by category and charts\n- Fixed the missing label and icon on the lyrics share button in the dark player\n- Fixed Listen Together jumping back after a track change, occasionally missing local playback commands, and replaying old commands after playlist updates (thanks to @Ranco7)\n- Fixed songs being reported as unavailable after a temporary playback URL failure. The player now retries first (thanks to @Ranco7)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+          "size": 31272636,
           "minOSVersion": "26.0"
         }
       ]
@@ -537,11 +537,11 @@
       "tintColor": "#1E5A96",
       "versions": [
         {
-          "version": "0.9.20",
-          "date": "2026-11-21T21:41:37Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.20\n\nApps Manager backups, and safer handling of databases that are in use.\n\n## New\n\n- **Import Apps Manager backups** ([#19](https://github.com/kolbicz/WQFiles/issues/19)): **Apps** → tap the app → **Import as Backup…** now accepts `.adbk` files from Apps Manager. The app's data is saved as a normal WQ Files backup, ready to restore.\n  - Only the app's own data folder is imported. App Group data in the file isn't, because WQ Files backups don't include App Groups. The keychain items Apps Manager saves are encrypted, so they can't be imported either. When you import, WQ Files lists what it left out.\n  - If the file says it belongs to a different app than the one you tapped, WQ Files asks first, as with any other import.\n  - Opening an `.adbk` from the Files app or the share sheet doesn't start an import; start it from Apps.\n\n## Fixed\n\n- **Files another app is using:** deleting or replacing them, for example an app's database in its App Group while the app runs, failed with \"Resource temporarily unavailable (errno 35)\". WQ Files now says another app is using the file and that quitting that app and trying again should work. Its extensions or widgets can keep the file open even after you quit it.\n- **Databases in use stay intact:** an app's database comes with `-wal` and `-shm` files next to it, and while the app runs, iOS doesn't lock the `-wal` file. WQ Files could delete or replace it while refusing the database file, which lost the app's newest data. Now a database and its `-wal`, `-shm` and `-journal` files are only changed together: if one of them is in use, none of them is touched. This applies to deleting (also whole folders), replacing on import and editing.\n- **Deleting or importing several files at once:** each database is handled before its `-wal` and `-shm` files, which are skipped if the database itself couldn't be deleted or replaced. \"N of M files were imported\" is translated now.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to braless for the Apps Manager sample, and to everyone who sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `9ddfa3c1ff01de4d76f601d3b6b76390436136d529f029b9bfaa48c501cfe197`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.20/WQFiles.ipa",
-          "size": 2199929,
+          "version": "0.9.31",
+          "date": "2026-11-28T15:25:42Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, or tap the top row and type a value like `644` or `755`.\n  - Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n  - Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n  - Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too.\n- **\"Backup was edited\" names the files:** new app backups keep a list of their files. When a backup no longer matches what was saved, the warning names up to three files per folder that were changed, removed or added, and the Log lists all of them with their sizes. Backups made with earlier versions have no list, so the warning says that instead.\n\n## Fixed\n\n- **Import as Backup on iOS 27.2.1** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): every import of an Apps Manager backup (and of any ZIP holding an app's container metadata file) failed with \"Operation not permitted\", because iOS refuses to create a file with that name. WQ Files now unpacks it under another name and still uses it to check that the backup belongs to the app you tapped.\n- **No message after an import** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): when an import finished while the Files sheet was still closing, its result (success or error) was never shown, so nothing seemed to happen. The message now appears once the sheet has closed.\n\n## Known issue\n\n- **Import as Backup → Folder** still doesn't return the picked folder on some devices ([#72](https://github.com/kolbicz/WQFiles/issues/72)). Picking a ZIP or `.adbk` file with **File** works.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to truongtv22 for tracking down the Import as Backup failure on device and for the first fix ([#79](https://github.com/kolbicz/WQFiles/pull/79)), and to everyone who sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `ea22834e373c020305f639b6ca683ddf45a813963a9f47652096b5f517d48db8`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "size": 2291693,
           "minOSVersion": "26.0"
         }
       ]
@@ -556,11 +556,11 @@
       "tintColor": "#F0E0E0",
       "versions": [
         {
-          "version": "0.5.0",
-          "date": "2026-11-18T11:48:53Z",
-          "localizedDescription": "显示版本 **0.5**，构建 **1**；内部发布修订 **0.5.0**。\n\n这个版本的主题是「找得到、看得懂、拿得走」：\n\n- **全局文件搜索**：跨 App 搜索用户文件，结果边扫边出；支持文件名 / 相对路径 / App 名、类型与最小大小筛选、路径 / 大小 / 最新排序。结果可原地预览或打开所在目录，扫描中可取消。\n- **空间变化**：按「较上次 / 近 7 天 / 近 30 天」比较，按增长排序并显示合计占用与净变化；新增全部 App 合计趋势图，单 App 详情保留当前大小、较上次、近 7 天与扫描历史。\n- **文件审计与导出**：大文件 / 重复文件按 App 分组，重复项经 SHA-256 确认；清理时每个 App 至少保留一份，删除进入空间透镜回收站。导出中心可分享或存储到「文件」，目标写入完成才记成功，取消 / 失败会清理临时目录。\n- **安全与一致性**：跨 App 的相同文件不再被当成可互相替代；重复清理不能选中某个 App 的最后一份；上次中断的导出在重开后显示「已中断」；清理 14 个无用本地化 key，中英文 813 个 key 对齐。\n- **界面**：修复空间变化页底部被悬浮 Tab Bar 遮挡；补充全局搜索、空间趋势、导出选择面板的中英文文案。\n\n验证：23 个本地测试程序、9 条模拟器 UI 流程、Debug 模拟器与 Release arm64 构建、`xcodebuild analyze` 全部通过，编译警告 0 条。\n\n已知边界：本轮 IPA 未签名，未在真机安装；超大 App 的冷扫描耗时、App Group 签名、分享 / 存储到「文件」以及强制中断场景仍需真机验收。空间趋势样本不足时显示「—」，这是预期行为。\n\n**遇到问题或有建议，欢迎到 [GitHub Issues](https://github.com/hseons/WQManager/issues) 提出**。请尽量附上系统版本、App 名称、复现步骤和截图；崩溃日志可配合附件中的 dSYM 定位。\n\n附件为**未签名 IPA**、SHA-256 和 dSYM，请按项目说明保留 App Group 权限重新签名后安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
-          "size": 952702,
+          "version": "0.6.0",
+          "date": "2026-11-28T13:39:34Z",
+          "localizedDescription": "## 这次多了什么\n\n- **共享容器可以清理了**（issue #4 的后半）：应用工具 →「共享容器」，只有本构建拥有 App Group 的那个容器标「可清理」。选中文件或文件夹 →「移到回收站」→ 确认。项目进入 WQManager 自己的回收站（设置 → 回收站），随时还原；每次移动都记进「记录」。\n- **无法证明归属的容器仍然只读**：其他 App 的 Group 只给浏览和导出，不提供删除。这是刻意的——拆掉别人正在用的数据是找不回来的。\n- **空间变化折线更好读**：涨红、跌绿，右上直接给本次增量，左上给最新大小；长历史自动抽稀，容器变化处才断开。\n\n## 顺手修掉\n\n- 扫描历史里一条日期越界会让整份历史读不出来（无符号乘法回绕写坏了 plist）。现在记录时拒绝越界日期，加载时跳过坏行。\n\n## 安装\n\n未签名包，需要用自己的描述文件重签，**保留 App Group `group.mumu.wqmanager`**（App 与分享扩展都要）。构建号 6，比 5 大，覆盖安装是升级。\n\n## 验证\n\n- 26 个单元测试程序全过；20 个 UI 用例全过（新增清理全流程：可清理标记 → 选择 → 销毁按钮 → 确认 → 文件离开容器 → 空态）。\n- Release 构建主 App 与扩展均为 0.6.0 / 6。\n\n`WQManager-0.6.0-build6-unsigned.ipa` · `WQManager-0.6.0-build6-dSYM.zip`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "size": 1022757,
           "minOSVersion": "26.0"
         }
       ]
@@ -580,11 +580,11 @@
       "tintColor": "#0084ff",
       "versions": [
         {
-          "version": "0.10.0",
-          "date": "2026-11-21T03:09:18Z",
-          "localizedDescription": "### What's Changed\r\n\r\n* 下拉刷新不清空已加载列表内容 by @duofuwang in https://github.com/huamurui/zhihu-minus-minus/pull/193\r\n* fix: 个人主页分页拼接时按 id 去重 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/198\r\n* 完善划线评论、选区操作与富文本阅读 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/200\r\n* 稳定折叠回答卡片的滚动位置，直接展示同题问题详情 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/201\r\n* fix: 预览列表模式下点回答卡片不发起标题过渡 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/202\r\n* 为「我的」页添加随滚动收起的头像和模糊封面 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/205\r\n* fix: 展开问题描述时不再闪出灰色占位条 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/203\r\n* 修复 Android 下拉刷新手势，调整 iOS 为 42 个等距齿位 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/206\r\n* 改善 iOS 双栏弹窗，支持知乎扫码登录和无图模式 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/207\r\n* 长图文正文分批渲染，优先显示首屏 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/208\r\n* 让「我的」页头像随滚动融入灵动岛和相机挖孔 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/210\r\n\r\n### New Contributors\r\n* @duofuwang made their first contribution in https://github.com/huamurui/zhihu-minus-minus/pull/193\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.9.10...v0.10.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa",
-          "size": 14901422,
+          "version": "0.10.1",
+          "date": "2026-11-25T07:00:41Z",
+          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\r\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\r\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\r\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\r\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\r\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
           "minOSVersion": "15.1"
         }
       ]
@@ -637,11 +637,11 @@
       "tintColor": "#D0E0F0",
       "versions": [
         {
-          "version": "1.0.38",
-          "date": "2026-11-24T06:26:10Z",
-          "localizedDescription": "**返回手势**\n- 所有二级页面都能从页面任意位置右滑返回，不再只认屏幕边缘；手指在进度条、滑块上拖动时不会误触返回（#4）\n- 在视频页的播放器上从边缘右滑也能直接返回\n\n**修复**\n- 进入竖屏刷视频后偶尔卡住、播放器点击没反应的问题；竖屏入口按钮不再需要点两次\n- 视频简介里的链接现在能正常打开\n- 页面返回结束后若还有画面留在屏幕上，会自动清理\n\n**界面缩放**\n- 界面缩放现在只缩放页面内容，底部标签栏、顶部导航栏和工具栏保持系统原本大小\n- iPhone Duo：开启界面缩放后，外屏的标签栏和工具栏仍会放在状态栏旁的侧边列，不再跑到顶部和底部\n\n**iPhone Duo**\n- 外屏打开动态详情、评论区、私信等页面时，内容不再挤在左边\n\n**iPad**\n- 全屏播放时右下角新增退出全屏按钮\n- 首页刷新后「新推荐看完了」提示独占一行，不再占一个视频卡片的位置，上下两批推荐各自对齐\n\n附件为未签名 IPA，需要自行签名安装",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.38/LiLite-1.0.38-unsigned.ipa",
-          "size": 27008027,
+          "version": "1.0.50",
+          "date": "2026-11-29T10:12:39Z",
+          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片上的玻璃块，两端与卡片对齐；半折时左右各对齐自己那一半。\n- iPhone Duo 外屏：「我的」页头像和名字不再随顶栏收起、展开跳动。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+          "size": 29162122,
           "minOSVersion": "17.0"
         }
       ]
@@ -668,6 +668,83 @@
   ],
   "news": [
     {
+      "appID": "com.hghubx.app",
+      "title": "HGhub 3.2.1 · 29 Nov 2026",
+      "identifier": "HGhub-release-v3.2.1",
+      "caption": "HGhub 3.2.1 is available.",
+      "date": "2026-11-29T15:39:47Z",
+      "tintColor": "#60C0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.1"
+    },
+    {
+      "appID": "com.ligg.anime_flow",
+      "title": "AnimeFlow 2.7.1 · 29 Nov 2026",
+      "identifier": "AnimeFlow-release-v2.7.1",
+      "caption": "AnimeFlow 2.7.1 is available.",
+      "date": "2026-11-29T12:08:42Z",
+      "tintColor": "#124EB3",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AnimeFlow/images/news.png",
+      "notify": true,
+      "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.7.1"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "轻哩 1.0.50 · 29 Nov 2026",
+      "identifier": "轻哩-release-v1.0.50",
+      "caption": "轻哩 1.0.50 is available.",
+      "date": "2026-11-29T10:12:39Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.50"
+    },
+    {
+      "appID": "moye.MeloX",
+      "title": "MeloX 1.5.0 · 28 Nov 2026",
+      "identifier": "MeloX-release-v1.5.0",
+      "caption": "MeloX 1.5.0 is available.",
+      "date": "2026-11-28T15:34:29Z",
+      "tintColor": "#E01F2D",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/youshen2/MeloX/releases/tag/v1.5.0"
+    },
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.31 · 28 Nov 2026",
+      "identifier": "WQ Files-release-v0.9.31",
+      "caption": "WQ Files 0.9.31 is available.",
+      "date": "2026-11-28T15:25:42Z",
+      "tintColor": "#1E5A96",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
+    },
+    {
+      "appID": "mumu.pduola.WQManager",
+      "title": "WQManager 0.6.0 · 28 Nov 2026",
+      "identifier": "WQManager-release-v0.6.0",
+      "caption": "WQManager 0.6.0 is available.",
+      "date": "2026-11-28T13:39:34Z",
+      "tintColor": "#F0E0E0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQManager/images/news.png",
+      "notify": true,
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.0"
+    },
+    {
+      "appID": "com.huamu013.ZhihuMinusMinus",
+      "title": "ZhihuMinusMinus 0.10.1 · 25 Nov 2026",
+      "identifier": "ZhihuMinusMinus-release-v0.10.1",
+      "caption": "ZhihuMinusMinus 0.10.1 is available.",
+      "date": "2026-11-25T07:00:41Z",
+      "tintColor": "#0084ff",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
+    },
+    {
       "appID": "com.karliang.packagecounter",
       "title": "HayDay 助手 1.0-10 · 24 Nov 2026",
       "identifier": "HayDay 助手-release-v1.0-10",
@@ -677,28 +754,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HayDay/images/news.png",
       "notify": true,
       "url": "https://github.com/kar-liang/PackageCounter/releases/tag/v1.0-10"
-    },
-    {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "轻哩 1.0.38 · 24 Nov 2026",
-      "identifier": "轻哩-release-v1.0.38",
-      "caption": "轻哩 1.0.38 is available.",
-      "date": "2026-11-24T06:26:10Z",
-      "tintColor": "#D0E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.38"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhub 2.2.9 · 24 Nov 2026",
-      "identifier": "HGhub-release-v2.2.9",
-      "caption": "HGhub 2.2.9 is available.",
-      "date": "2026-11-24T00:07:31Z",
-      "tintColor": "#60C0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v2.2.9"
     },
     {
       "appID": "nsk-1695.v-team.cn",
@@ -734,28 +789,6 @@
       "url": "https://github.com/missuo/kumone/releases/tag/v0.3.38"
     },
     {
-      "appID": "com.ligg.anime_flow",
-      "title": "AnimeFlow 2.7.0 · 22 Nov 2026",
-      "identifier": "AnimeFlow-release-v2.7.0",
-      "caption": "AnimeFlow 2.7.0 is available.",
-      "date": "2026-11-22T04:50:04Z",
-      "tintColor": "#124EB3",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AnimeFlow/images/news.png",
-      "notify": true,
-      "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.7.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.20 · 21 Nov 2026",
-      "identifier": "WQ Files-release-v0.9.20",
-      "caption": "WQ Files 0.9.20 is available.",
-      "date": "2026-11-21T21:41:37Z",
-      "tintColor": "#1E5A96",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.20"
-    },
-    {
       "appID": "com.zephyr.breeze",
       "title": "Breeze 3.1.0 · 21 Nov 2026",
       "identifier": "Breeze-release-v3.1.0",
@@ -765,17 +798,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
       "notify": true,
       "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.0"
-    },
-    {
-      "appID": "com.huamu013.ZhihuMinusMinus",
-      "title": "ZhihuMinusMinus 0.10.0 · 21 Nov 2026",
-      "identifier": "ZhihuMinusMinus-release-v0.10.0",
-      "caption": "ZhihuMinusMinus 0.10.0 is available.",
-      "date": "2026-11-21T03:09:18Z",
-      "tintColor": "#0084ff",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.0"
     },
     {
       "appID": "com.kodjodevf.mangayomi",
@@ -820,17 +842,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
       "notify": true,
       "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.2.5+261113"
-    },
-    {
-      "appID": "mumu.pduola.WQManager",
-      "title": "WQManager 0.5.0 · 18 Nov 2026",
-      "identifier": "WQManager-release-v0.5.0",
-      "caption": "WQManager 0.5.0 is available.",
-      "date": "2026-11-18T11:48:53Z",
-      "tintColor": "#F0E0E0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQManager/images/news.png",
-      "notify": true,
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.5.0"
     },
     {
       "appID": "com.karliang.mangadock",
@@ -886,17 +897,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Husk/images/news.png",
       "notify": true,
       "url": "https://github.com/Leviidev/Husk/releases/tag/3.4"
-    },
-    {
-      "appID": "moye.MeloX",
-      "title": "MeloX 1.4.1 · 30 Oct 2026",
-      "identifier": "MeloX-release-v1.4.1",
-      "caption": "MeloX 1.4.1 is available.",
-      "date": "2026-10-30T13:43:14Z",
-      "tintColor": "#E01F2D",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/youshen2/MeloX/releases/tag/v1.4.1"
     },
     {
       "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
