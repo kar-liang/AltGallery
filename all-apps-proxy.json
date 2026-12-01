@@ -40,11 +40,11 @@
       "tintColor": "#FF375F",
       "versions": [
         {
-          "version": "0.9",
-          "date": "2026-10-16T22:25:27Z",
-          "localizedDescription": "A small build update for 0.9 with a number of bug fixes.\r\n\r\n- Fixed some pages not loading in webtoon reader\r\n- Improved webtoon reader memory usage (hopefully fixes crash after reading multiple chapters)\r\n- Fixed crash when searching anywhere in the macOS app\r\n- Various other bug fixes",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
-          "size": 14753154,
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
           "minOSVersion": "15.0"
         }
       ]
@@ -156,11 +156,11 @@
       "tintColor": "#E23B38",
       "versions": [
         {
-          "version": "3.1.0",
-          "date": "2026-11-21T13:52:36Z",
-          "localizedDescription": "## 📝 更新日志\r\n## [v3.1.0]\r\n\r\n### 功能更新\r\n\r\n- 添加鸿蒙（HarmonyOS NEXT）支持\r\n- 添加导入外部漫画功能，支持文件夹与 CBZ / CBR / CB7 / CBT 等压缩包\r\n- 编辑已下载漫画时支持导入章节与图片、编辑分卷\r\n- 外观设置新增「漫画详情页」样式，可分别隐藏点赞、评论、本地收藏与云收藏按钮\r\n- 新增显示滚动条与滚动条常驻开关\r\n- 同步设置支持自定义自动同步间隔\r\n- 阅读设置新增「条漫放大后连续滚动」实验性开关 by [0kitasan](https://github.com/0kitasan)\r\n\r\n### 修复\r\n\r\n- 修复书架文件夹的漫画数量不随来源筛选变化的问题\r\n- 修复下载任务重启后进度丢失的问题\r\n- 修复不包含下载内容的备份无法导入的问题\r\n\r\n### 优化\r\n\r\n- 优化插件启动速度\r\n- 优化内存占用\r\n\r\n### ui调整\r\n\r\n- 调整部分ui样式\r\n\r\n### 杂项\r\n\r\n- 数据存储全面迁移到 SQLite\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.1.0.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/windows-installer-v3.1.0.exe) |\r\n| **macOS** | [Breeze-macOS-v3.1.0.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-macOS-v3.1.0.dmg) |\r\n| **Android** | [app-arm64-v8a-release-v3.1.0.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/app-arm64-v8a-release-v3.1.0.apk) |\r\n| **iOS** | [Breeze-iOS-v3.1.0.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa) |\r\n| **Linux** | [breeze-v3.1.0.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/breeze-v3.1.0.flatpak) |\r\n| **Linux (DEB)** | [breeze_3.1.0_amd64-v3.1.0.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/breeze_3.1.0_amd64-v3.1.0.deb) |\r\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.0.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-ohos-arm64-v3.1.0.hap) |\r\n\r\n> 💡 **不知道该下载哪个文件？**\r\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
-          "size": 27861953,
+          "version": "3.1.1",
+          "date": "2026-11-30T09:52:33Z",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.1.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/windows-installer-v3.1.1.exe) |\n| **macOS** | [Breeze-macOS-v3.1.1.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-macOS-v3.1.1.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.1.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/app-arm64-v8a-release-v3.1.1.apk) |\n| **iOS** | [Breeze-iOS-v3.1.1.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa) |\n| **Linux** | [breeze-v3.1.1.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/breeze-v3.1.1.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.1_amd64-v3.1.1.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/breeze_3.1.1_amd64-v3.1.1.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.1.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-ohos-arm64-v3.1.1.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
+          "size": 27816907,
           "minOSVersion": "15.0"
         }
       ]
@@ -175,11 +175,11 @@
       "tintColor": "#F06090",
       "versions": [
         {
-          "version": "1.1.8",
-          "date": "2026-11-23T17:50:55Z",
-          "localizedDescription": "## v1.1.8 更新内容\n\n### ✨ 新增功能与正式转正\n- **大屏自适应布局正式转正（iPad / iPhone Duo）**：\n  - 宽屏、iPad、iPhone Duo 展开态及分屏窗口全面启用自适应多栏网格、自适应侧边/底部导航、双栏视频详情页与双栏直播间，并移除实验室开关固化为正式默认体验。\n  - 折叠态 iPhone Duo 适配左侧 9:16 主内容区与右侧竖向功能栏，弹窗严格限定在内容区内不遮挡侧边栏。\n- **动态页新增多栏布局与纯文本引用卡排版**：\n  - 支持**列表**、**瀑布流**、**16:9 等高网格**三种布局自由切换，可在动态页顶部菜单或设置页随时调整。\n  - 纯文本短动态按字数自动阶梯放大并居中排布，搭配极淡引号角标与柔和微渐变底纹，消除短句卡片留白空洞感。\n- **播放器长按滑动调速与上滑锁定**：\n  - 长按默认触发 `1.5x` 倍速，左右滑动可丝滑切换档位（`1.25x / 1.5x / 2.0x`），上滑锁定持续倍速播放；点按锁定胶囊即可恢复原速且不唤醒播放控件。\n- **内容过滤新增充电专属屏蔽**：\n  - 支持在过滤设置中按需开启屏蔽首页推荐与动态流中的充电专属及提前看视频（默认关闭）。\n- **搜索与「我的」页交互升级**：\n  - 搜索页支持原生 TabBar 形态切换与宽屏多栏发现/结果网格；「我的」页内嵌原生分组搜索栏。\n\n### 🎨 界面与交互优化\n- **视频详情页 UP 主关注角标优化**：移除头像外圈描边，改为右下角带背景镂空环的微角标（未关注为主题色 `+`，已关注平滑切换为克制的 `✓`）。\n- **卡片视觉更轻盈**：首页有边框自适应布局与动态页瀑布流/等高网格卡片统一去除厚重阴影，并调低描边不透明度（浅色 `0.06` / 深色 `0.10`）。\n- **根 TabBar 过渡与内嵌弹窗打磨**：\n  - 修复详情页返回时根 TabBar 闪现及搜索 Tab 对接异常。\n  - 展开态竖屏与双栏分屏下的分P、合集、分集与评论回复弹窗采用原生 Liquid Glass 内嵌卡片，弹窗弹出时自动隐藏底部工具栏并在关闭后即时恢复页面滚动。\n\n### 🐛 问题修复\n- 修复动态页下拉刷新偶发被取消或阻塞的问题。\n- 修复评论楼中楼回复取消加载后状态卡死、再次进入无法自动重试的问题。\n- 修复外部深链跳转用户主页路由、多账号切换及部分搜索筛选按钮在深浅模式下的文字反色问题。\n\n### 📦 未签名 IPA 信息\n- **Bundle ID**：`com.rayc.cilicili`\n- **版本**：`1.1.8 (233)`\n- **SHA-256**：`03109c17f6a16eee9d3ec175059ec917c78c4a14d7290bcd787f52de227f4434`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v1.1.8/bili-release-unsigned.ipa",
-          "size": 25470044,
+          "version": "2.0.0",
+          "date": "2026-11-30T18:44:55Z",
+          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放期无效重绘，历史/收藏/稍后再看改为按需懒加载。\n\n### 产物校验\n- 未签名 Release IPA：`bili-release-unsigned.ipa`（Bundle ID: `com.rayc.cilicili`）\n- SHA-256：`4b79143ab0b0028c5cc51b1c610b7b1d717258cf710d0dfe15b50cb7df266761`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+          "size": 27322877,
           "minOSVersion": "26.1"
         }
       ]
@@ -237,11 +237,11 @@
       "tintColor": "#60C0F0",
       "versions": [
         {
-          "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
-          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-          "size": 5324985,
+          "version": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "localizedDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\n\n## 修复\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\n\n## 验证\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
           "minOSVersion": "15.0"
         }
       ]
@@ -537,11 +537,11 @@
       "tintColor": "#1E5A96",
       "versions": [
         {
-          "version": "0.9.31",
-          "date": "2026-11-28T15:25:42Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, or tap the top row and type a value like `644` or `755`.\n  - Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n  - Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n  - Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too.\n- **\"Backup was edited\" names the files:** new app backups keep a list of their files. When a backup no longer matches what was saved, the warning names up to three files per folder that were changed, removed or added, and the Log lists all of them with their sizes. Backups made with earlier versions have no list, so the warning says that instead.\n\n## Fixed\n\n- **Import as Backup on iOS 27.2.1** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): every import of an Apps Manager backup (and of any ZIP holding an app's container metadata file) failed with \"Operation not permitted\", because iOS refuses to create a file with that name. WQ Files now unpacks it under another name and still uses it to check that the backup belongs to the app you tapped.\n- **No message after an import** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): when an import finished while the Files sheet was still closing, its result (success or error) was never shown, so nothing seemed to happen. The message now appears once the sheet has closed.\n\n## Known issue\n\n- **Import as Backup → Folder** still doesn't return the picked folder on some devices ([#72](https://github.com/kolbicz/WQFiles/issues/72)). Picking a ZIP or `.adbk` file with **File** works.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to truongtv22 for tracking down the Import as Backup failure on device and for the first fix ([#79](https://github.com/kolbicz/WQFiles/pull/79)), and to everyone who sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `ea22834e373c020305f639b6ca683ddf45a813963a9f47652096b5f517d48db8`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "size": 2291693,
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Latest Backup (AirDrop…)**, **Open Data Folder** and **Copy Identifier**. **Back Up All** backs up every group of the app at once.\n  - Group backups appear in **App Backups** under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore.\n  - Restoring a group asks first and names the installed apps that probably use it, since they all see the change. Close those apps before restoring.\n  - Group backups are separate from the app's own backup: back up both when you need everything.\n  - iOS doesn't record which app owns a group, so groups are matched by name: groups named after the app, and other groups from the same developer. A group named unlike its app isn't listed; open it from the App Groups folder instead.\n- **Release notes in the app:** **Settings** → **Release Notes** lists every version, newest first, and shows its notes without a connection ([#75](https://github.com/kolbicz/WQFiles/issues/75)). In the classic design the row is in the tools list on the start screen. The notes are in English.\n\n## Fixed\n\n- **Language in LiveContainer:** the language picked in **Settings** → **Language** had no effect when WQ Files ran inside LiveContainer, so the app could stay in a language you couldn't change ([#77](https://github.com/kolbicz/WQFiles/issues/77)). WQ Files now loads the picked language itself. Not yet confirmed in LiveContainer: if it still doesn't switch, please send the Log.\n  - **System Default** still follows the language iOS starts the app in. If that is the wrong one in LiveContainer, pick a language from the list.\n- **File actions while searching:** with the search field open in the file browser, **Share as ZIP**, **Share**, **Rename**, **Delete** and the other actions that open a sheet or ask first did nothing, and their messages weren't shown. They now work from search results, and closing a progress window no longer closes the search.\n- **\"Backup was edited\" for older backups:** backups made before 0.9.31 have no file list, so the warning now says plainly that it can't name the changed files, instead of listing nothing.\n\n## Changed\n\n- **Clearer restore errors:** when a restore stops because its copy of the backup doesn't match the backup (\"The copied tree could not be verified\"), the message now names the first file that differs, and the Log lists up to 20 differences with sizes and permissions. If the backup itself changed during the restore, it says that instead. Nothing is changed in either case. If you see this, please send the Log.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) instead, or zip the folder and pick the ZIP with **File**. See [Troubleshooting](https://github.com/kolbicz/WQFiles#troubleshooting).\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who asked for App Group backups and sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670,
           "minOSVersion": "26.0"
         }
       ]
@@ -637,11 +637,11 @@
       "tintColor": "#D0E0F0",
       "versions": [
         {
-          "version": "1.0.50",
-          "date": "2026-11-29T10:12:39Z",
-          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片上的玻璃块，两端与卡片对齐；半折时左右各对齐自己那一半。\n- iPhone Duo 外屏：「我的」页头像和名字不再随顶栏收起、展开跳动。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
-          "size": 29162122,
+          "version": "1.0.52",
+          "date": "2026-11-30T22:51:54Z",
+          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+          "size": 34346227,
           "minOSVersion": "17.0"
         }
       ]
@@ -668,15 +668,70 @@
   ],
   "news": [
     {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "轻哩 1.0.52 · 30 Nov 2026",
+      "identifier": "轻哩-release-v1.0.52",
+      "caption": "轻哩 1.0.52 is available.",
+      "date": "2026-11-30T22:51:54Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.52"
+    },
+    {
       "appID": "com.hghubx.app",
-      "title": "HGhub 3.2.1 · 29 Nov 2026",
-      "identifier": "HGhub-release-v3.2.1",
-      "caption": "HGhub 3.2.1 is available.",
-      "date": "2026-11-29T15:39:47Z",
+      "title": "HGhub 3.3.0 · 30 Nov 2026",
+      "identifier": "HGhub-release-v3.3.0",
+      "caption": "HGhub 3.3.0 is available.",
+      "date": "2026-11-30T22:01:11Z",
       "tintColor": "#60C0F0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
       "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.1"
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.3.0"
+    },
+    {
+      "appID": "app.aidoku.Aidoku",
+      "title": "Aidoku 0.9.1 · 30 Nov 2026",
+      "identifier": "Aidoku-release-v0.9.1",
+      "caption": "Aidoku 0.9.1 is available.",
+      "date": "2026-11-30T19:57:32Z",
+      "tintColor": "#FF375F",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Aidoku/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
+    },
+    {
+      "appID": "nsk-1695.v-team.cn",
+      "title": "cilicili 2.0.0 · 30 Nov 2026",
+      "identifier": "cilicili-release-v2.0.0",
+      "caption": "cilicili 2.0.0 is available.",
+      "date": "2026-11-30T18:44:55Z",
+      "tintColor": "#F06090",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/cilicili/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.0.0"
+    },
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.32 · 30 Nov 2026",
+      "identifier": "WQ Files-release-v0.9.32",
+      "caption": "WQ Files 0.9.32 is available.",
+      "date": "2026-11-30T11:23:15Z",
+      "tintColor": "#1E5A96",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.32"
+    },
+    {
+      "appID": "com.zephyr.breeze",
+      "title": "Breeze 3.1.1 · 30 Nov 2026",
+      "identifier": "Breeze-release-v3.1.1",
+      "caption": "Breeze 3.1.1 is available.",
+      "date": "2026-11-30T09:52:33Z",
+      "tintColor": "#E23B38",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.1"
     },
     {
       "appID": "com.ligg.anime_flow",
@@ -690,17 +745,6 @@
       "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.7.1"
     },
     {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "轻哩 1.0.50 · 29 Nov 2026",
-      "identifier": "轻哩-release-v1.0.50",
-      "caption": "轻哩 1.0.50 is available.",
-      "date": "2026-11-29T10:12:39Z",
-      "tintColor": "#D0E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.50"
-    },
-    {
       "appID": "moye.MeloX",
       "title": "MeloX 1.5.0 · 28 Nov 2026",
       "identifier": "MeloX-release-v1.5.0",
@@ -710,17 +754,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
       "notify": true,
       "url": "https://github.com/youshen2/MeloX/releases/tag/v1.5.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.31 · 28 Nov 2026",
-      "identifier": "WQ Files-release-v0.9.31",
-      "caption": "WQ Files 0.9.31 is available.",
-      "date": "2026-11-28T15:25:42Z",
-      "tintColor": "#1E5A96",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
     },
     {
       "appID": "mumu.pduola.WQManager",
@@ -756,17 +789,6 @@
       "url": "https://github.com/kar-liang/PackageCounter/releases/tag/v1.0-10"
     },
     {
-      "appID": "nsk-1695.v-team.cn",
-      "title": "cilicili 1.1.8 · 23 Nov 2026",
-      "identifier": "cilicili-release-v1.1.8",
-      "caption": "cilicili 1.1.8 is available.",
-      "date": "2026-11-23T17:50:55Z",
-      "tintColor": "#F06090",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/cilicili/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Rone89/cilicili/releases/tag/v1.1.8"
-    },
-    {
       "appID": "app.local.iPadn",
       "title": "iPadn 2.3.5 · 23 Nov 2026",
       "identifier": "iPadn-release-v2.3.5",
@@ -787,17 +809,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Kumone/images/news.png",
       "notify": true,
       "url": "https://github.com/missuo/kumone/releases/tag/v0.3.38"
-    },
-    {
-      "appID": "com.zephyr.breeze",
-      "title": "Breeze 3.1.0 · 21 Nov 2026",
-      "identifier": "Breeze-release-v3.1.0",
-      "caption": "Breeze 3.1.0 is available.",
-      "date": "2026-11-21T13:52:36Z",
-      "tintColor": "#E23B38",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.0"
     },
     {
       "appID": "com.kodjodevf.mangayomi",
@@ -908,17 +919,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/news.png",
       "notify": true,
       "url": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.16.3"
-    },
-    {
-      "appID": "app.aidoku.Aidoku",
-      "title": "Aidoku 0.9 · 16 Oct 2026",
-      "identifier": "Aidoku-release-v0.9-4",
-      "caption": "Aidoku 0.9 is available.",
-      "date": "2026-10-16T22:25:27Z",
-      "tintColor": "#FF375F",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Aidoku/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9-4"
     },
     {
       "appID": "com.coolapk.desktop",
