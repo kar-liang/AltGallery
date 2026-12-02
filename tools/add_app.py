@@ -33,7 +33,9 @@ API = "https://api.github.com"
 UA = "altgallery-add-app/1.0"
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TINT = "#3B82F6"
-MAX_IPA_BYTES = 400 * 1024 * 1024
+# 2 GiB: some IPAs legitimately exceed 400 MiB — Andarium (imxieyi/Kernarium)
+# bundles a full Android system image and its IPA is ~1.2 GiB (2026-12-02).
+MAX_IPA_BYTES = 2 * 1024 * 1024 * 1024
 
 
 def api(url: str, token: str | None) -> tuple[int, object]:
