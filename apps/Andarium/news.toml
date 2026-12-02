@@ -1,0 +1,5 @@
+# render_news.py config: python3 tools/render_news.py --out apps/Andarium
+name = "Andarium"
+tagline = "Run real Linux kernel nati"
+
+[colors]
