@@ -16,11 +16,11 @@
       "tintColor": "#60C0F0",
       "versions": [
         {
-          "version": "3.4.1",
-          "date": "2026-12-04T23:11:15Z",
-          "localizedDescription": "# HGhubX v3.4.1\r\n\r\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\r\n\r\n## 新增与优化\r\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\r\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\r\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\r\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「清理未通过」。\r\n5. **快捷切源、回顶／置底与启动加速（#386、#389、#406）**：长按或右键「首页」呼出快捷切源；长列表新增回顶／置底按钮；「我的」收藏优先从本地快照秒开；默认采用系统字体。\r\n6. **容错保护、日志清理与反馈入口（#409、#410、#417）**：全端接入错误边界（异常可原地重试／返回）；支持日志体积上限与一键清理；「关于与反馈」提供 Telegram 反馈群与 GitHub 反馈表单；发布资产附带 `SHA256SUMS.txt` 与 SLSA 构建溯源证明。\r\n\r\n## 修复\r\n1. **播放与媒体加载（#394、#411）**：修复 MP4 直链视频源无法播放的问题；跨源媒体遇 `403` 自动去 `Referer` 重试并短时记忆。\r\n2. **启动线路同步与卡顿（#408）**：修复切源冷启动保留旧源线路及切回应用高频同步导致的设置页卡顿。\r\n3. **跨源诊断与多端交互（#373、#375、#377、#380、#390、#410）**：清晰区分跨源重定向与安全拦截；修复 iPhone Duo 布局与折痕、转屏安全区、画面增强、锁屏焦点、老 WebView 兼容及窄屏／浅色显示问题。\r\n4. **构建与告警清理（#424、#425、#426）**：清理跨平台构建、打包与 CI 告警。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包与便携包（`x64`）；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\r\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3004001`），可从 `v3.3.x` 直接覆盖升级，保留全部本地数据。\r\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.4.0`。\r\n\r\n## 致谢\r\n- 感谢代码贡献者 @zxsos，以及问题反馈者 `530734346`、`haodayitiaolong`、`enjue`。\r\n\r\n## 验证\r\n- [标准版 CI #47441465143](https://github.com/zxsos/HGhubX/actions/runs/47441465143) 与 [TV CI #47441465111](https://github.com/zxsos/HGhubX/actions/runs/47441465111) 全量通过。\r\n- [Release · v3.4.1 #47442579826](https://github.com/zxsos/HGhubX/actions/runs/47442579826) 六平台构建与发布全部通过。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
-          "size": 5519883,
+          "version": "3.5.7",
+          "date": "2026-12-06T17:36:13Z",
+          "localizedDescription": "# HGhubX v3.5.7\n\n本版继 `v3.5.5` 后正式发布（`v3.5.6` 因 iOS 与 HarmonyOS 打包报错未对外发版），新增视频源插件异步执行、严格 HTTPS 子域通配符与白名单播放请求头，提供全端零权限无痕「浏览源站」兜底窗口，升级完整 Android Material Design 3 动态主题与 Windows NSIS 原地免卸载覆盖安装向导，并修复 iOS 取消静音被动暂停、浅色模式全黑界面系统栏图标发黑、收藏筛选乱序及 iOS/HarmonyOS 构建问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **视频源插件异步方法、HTTPS 子域通配符与安全播放请求头（#517）**：QuickJS 插件沙箱支持 `async`/`Promise` 方法在超时窗口内自动解析；`manifest.network.origins` 与 `mediaOrigins` 上限扩至 64 项并支持严格 `https://*.<domain>.<tld>` 通配符；`PlayInfo.headers` 支持白名单 `Referer` 与 `User-Agent`（剥离敏感凭据并在切线、切源时自动隔离）。\n2. **全端零权限无痕「浏览源站」独立窗口兜底（#523）**：针对启用浏览器校验的源站，报错恢复操作栏与「设置 → 视频源」单源更多菜单新增「浏览源站」，在桌面端（Windows / macOS / Linux）与移动端（Android / iOS / HarmonyOS）应用内打开零 IPC 权限、锁死当前源域名白名单且拦截广告弹窗的无痕浏览窗，关闭即清痕且不触碰主界面本地数据。\n3. **Android Material Design 3 完整动态主题与组件形态（#516）**：Android 14+（API 34+）读取系统原生表面容器与轮廓色阶令牌，开启「Material You 动态取色」后同步应用 MD3 圆角形态、交互状态层及各功能浮层配色。\n4. **Windows NSIS 原地免卸载覆盖升级与品牌化卸载向导（#522）**：双击新版 `x64-setup.exe` 升级时直接原地覆盖安装并保留原目录与本地数据（不再默认调起旧卸载器），卸载向导 1:1 补齐品牌图标、2× HiDPI 侧栏与顶栏图、四步向导及简中/繁中/英文语言自动继承。\n\n## 修复\n1. **iOS 播放中取消静音立即暂停（#524）**：iOS 实机静音后再次点开声音触发音频会话自中断导致暂停 -> 静音态停止宿主活跃抢占，取消静音时串行切换宿主 `Playback` 会话并抑制过渡窗被动中断。\n2. **浅色模式下全黑视频页与扫码页系统栏图标发黑（#518）**：Android 与 HarmonyOS 浅色模式停留在首页视频流、播放页或全屏扫码页时状态栏与导航栏图标发黑难辨认 -> 进入全黑媒体或取景界面自动保持浅色系统栏图标，离开或旋转后无损恢复。\n3. **「我的收藏」启用状态筛选后顺序被打乱（#519、#521）**：「我的 → 我的收藏」开启观看状态或连载状态筛选后不再按收藏先后排列 -> 筛选仅按条件过滤条目，严格保持原收藏顺序。\n4. **iOS 与 HarmonyOS 打包构建失败（#527）**：移除 `src-tauri/tauri.conf.json` 中与 Tauri 默认模板重复的 `WebKit` 框架声明，并修正 `SourceBrowserSheet.ets` 中 ArkUI 全局 `DismissDialogAction` 与 `DismissReason` 引用。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3005007`），可从 `v3.5.x`/`v3.4.x` 直接覆盖升级，保留全部本地数据。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.5.1`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos；感谢问题反馈者 `enjue`。\n\n## 验证\n- [PR #525 合并树标准版 CI #47677238307](https://github.com/zxsos/HGhubX/actions/runs/47677238307)、[TV CI #47677238299](https://github.com/zxsos/HGhubX/actions/runs/47677238299) 与 [PR #527 CI](https://github.com/zxsos/HGhubX/pull/527)（`Frontend build`、`Rust check and test`、`Browser smoke 1/4–4/4`、`Playback core/extended`、`Validate i18n packs`）全量通过。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+          "size": 6253778,
           "minOSVersion": "15.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.hghubx.app",
-      "title": "HGhub 3.4.1 · 04 Dec 2026",
-      "identifier": "HGhub-release-v3.4.1",
-      "caption": "HGhub 3.4.1 is available.",
-      "date": "2026-12-04T23:11:15Z",
+      "title": "HGhub 3.5.7 · 06 Dec 2026",
+      "identifier": "HGhub-release-v3.5.7",
+      "caption": "HGhub 3.5.7 is available.",
+      "date": "2026-12-06T17:36:13Z",
       "tintColor": "#60C0F0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
       "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.4.1"
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.5.7"
     }
   ]
 }
