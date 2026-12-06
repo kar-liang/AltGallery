@@ -175,11 +175,11 @@
       "tintColor": "#E23B38",
       "versions": [
         {
-          "version": "3.1.2",
-          "date": "2026-12-01T15:26:28Z",
-          "localizedDescription": "## 📝 更新日志\n## [v3.1.2]\n\n### 功能更新\n\n- 手机端书架筛选新增「网格列数」设置，支持选择自动或固定每行 2 / 3 / 4 / 5 列\n- 阅读器章节选择弹窗支持点击遮罩关闭，手机端支持下滑关闭\n\n### 修复\n\n- 修复开启插件同步后导致同步失败的问题\n- 修复搜索图源选择与聚合搜索中仍显示已禁用插件的问题\n- 修复阅读器顶栏返回按钮缺失的问题\n- 修复平板端侧边导航栏未避开顶部状态栏安全区的问题\n- 修复底部安全区重复留白及插件商店、评论区底部背景未铺到底的问题\n- 修复漫画详情页元数据标签胶囊与可点击标签高度未对齐的问题\n\n### 优化\n\n- 移动端界面接入按屏幕尺寸自适应的字号、图标与控件尺度，改善观感与触控体验\n\n### ui调整\n\n- 统一首页、云收藏与书架的顶栏及下划线标签栏样式，并对调发现页顶部搜索与排序按钮位置\n\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.2.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe) |\n| **macOS** | [Breeze-macOS-v3.1.2.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-macOS-v3.1.2.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.2.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/app-arm64-v8a-release-v3.1.2.apk) |\n| **iOS** | [Breeze-iOS-v3.1.2.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa) |\n| **Linux** | [breeze-v3.1.2.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze-v3.1.2.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.2_amd64-v3.1.2.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze_3.1.2_amd64-v3.1.2.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.2.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-ohos-arm64-v3.1.2.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-          "size": 27840901,
+          "version": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
           "minOSVersion": "15.0"
         }
       ]
@@ -258,7 +258,7 @@
         {
           "version": "3.4.1",
           "date": "2026-12-04T23:11:15Z",
-          "localizedDescription": "# HGhubX v3.4.1\n\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\n\n## 新增与优化\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「清理未通过」。\n5. **快捷切源、回顶／置底与启动加速（#386、#389、#406）**：长按或右键「首页」呼出快捷切源；长列表新增回顶／置底按钮；「我的」收藏优先从本地快照秒开；默认采用系统字体。\n6. **容错保护、日志清理与反馈入口（#409、#410、#417）**：全端接入错误边界（异常可原地重试／返回）；支持日志体积上限与一键清理；「关于与反馈」提供 Telegram 反馈群与 GitHub 反馈表单；发布资产附带 `SHA256SUMS.txt` 与 SLSA 构建溯源证明。\n\n## 修复\n1. **播放与媒体加载（#394、#411）**：修复 MP4 直链视频源无法播放的问题；跨源媒体遇 `403` 自动去 `Referer` 重试并短时记忆。\n2. **启动线路同步与卡顿（#408）**：修复切源冷启动保留旧源线路及切回应用高频同步导致的设置页卡顿。\n3. **跨源诊断与多端交互（#373、#375、#377、#380、#390、#410）**：清晰区分跨源重定向与安全拦截；修复 iPhone Duo 布局与折痕、转屏安全区、画面增强、锁屏焦点、老 WebView 兼容及窄屏／浅色显示问题。\n4. **构建与告警清理（#424、#425、#426）**：清理跨平台构建、打包与 CI 告警。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携包（`x64`）；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3004001`），可从 `v3.3.x` 直接覆盖升级，保留全部本地数据。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.4.0`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos，以及问题反馈者 `530734346`、`haodayitiaolong`、`enjue`。\n\n## 验证\n- [标准版 CI #47441465143](https://github.com/zxsos/HGhubX/actions/runs/47441465143) 与 [TV CI #47441465111](https://github.com/zxsos/HGhubX/actions/runs/47441465111) 全量通过。\n- [Release · v3.4.1 #47442579826](https://github.com/zxsos/HGhubX/actions/runs/47442579826) 六平台构建与发布全部通过。",
+          "localizedDescription": "# HGhubX v3.4.1\r\n\r\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\r\n\r\n## 新增与优化\r\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\r\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\r\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\r\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「清理未通过」。\r\n5. **快捷切源、回顶／置底与启动加速（#386、#389、#406）**：长按或右键「首页」呼出快捷切源；长列表新增回顶／置底按钮；「我的」收藏优先从本地快照秒开；默认采用系统字体。\r\n6. **容错保护、日志清理与反馈入口（#409、#410、#417）**：全端接入错误边界（异常可原地重试／返回）；支持日志体积上限与一键清理；「关于与反馈」提供 Telegram 反馈群与 GitHub 反馈表单；发布资产附带 `SHA256SUMS.txt` 与 SLSA 构建溯源证明。\r\n\r\n## 修复\r\n1. **播放与媒体加载（#394、#411）**：修复 MP4 直链视频源无法播放的问题；跨源媒体遇 `403` 自动去 `Referer` 重试并短时记忆。\r\n2. **启动线路同步与卡顿（#408）**：修复切源冷启动保留旧源线路及切回应用高频同步导致的设置页卡顿。\r\n3. **跨源诊断与多端交互（#373、#375、#377、#380、#390、#410）**：清晰区分跨源重定向与安全拦截；修复 iPhone Duo 布局与折痕、转屏安全区、画面增强、锁屏焦点、老 WebView 兼容及窄屏／浅色显示问题。\r\n4. **构建与告警清理（#424、#425、#426）**：清理跨平台构建、打包与 CI 告警。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包与便携包（`x64`）；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\r\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3004001`），可从 `v3.3.x` 直接覆盖升级，保留全部本地数据。\r\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.4.0`。\r\n\r\n## 致谢\r\n- 感谢代码贡献者 @zxsos，以及问题反馈者 `530734346`、`haodayitiaolong`、`enjue`。\r\n\r\n## 验证\r\n- [标准版 CI #47441465143](https://github.com/zxsos/HGhubX/actions/runs/47441465143) 与 [TV CI #47441465111](https://github.com/zxsos/HGhubX/actions/runs/47441465111) 全量通过。\r\n- [Release · v3.4.1 #47442579826](https://github.com/zxsos/HGhubX/actions/runs/47442579826) 六平台构建与发布全部通过。",
           "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
           "size": 5519883,
           "minOSVersion": "15.0"
@@ -397,11 +397,11 @@
       "tintColor": "#30E0F0",
       "versions": [
         {
-          "version": "1.7.0",
-          "date": "2026-11-07T08:08:32Z",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **温度可以显示为华氏度。** 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n- **充电预估。** 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n- **显示版本号。** 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)\n- **iPad 布局。** iPad 横屏和 13 英寸竖屏时，各页分成两栏；窄屏时仍是一栏。历史记录里单次充电的详情页在 iPad 上不再横向铺满。(#22)\n- **iPad 热力图。** 在 iPad 上，发热页画的是 iPad 的轮廓，各区域按 iPad Pro 11 英寸的内部布局放置：主板在中间，两侧是电芯，充电芯片在 USB-C 接口旁。设备页和设置里的图标也换成了 iPad。(#13, #22)\n\n## 修复\n\n- 发热：CPU 簇（`pACC`、`eACC`）和图像处理器（`ISP`）等传感器以前被归入\"其他传感器\"，现在算作 SoC，SoC 区域的温度也会把它们算进去。iPhone 11 上 `FrontCameraDie`、`BCMLBSkin` 这类名字连写的传感器以前会被分错区（比如前摄像头被当成机身），现在会先拆词再归类。(#13, #14)\n- 适配器页里\"单次采样\"那段说明以前在中文界面下一直显示英文，现在已有中文。\n\n## 注意\n\n- iPad 相关的改动只在模拟器里验证过，我手上没有 iPad。如果在 iPad 上看到问题，请从 设置 → 原始数据 复制导出并反馈。\n- iPad 上\"来自充电器\"的功率偏低（#13）这次还没有修：要确认其余的输入由哪个传感器测量，需要一份**充电时**导出的原始数据。有 iPad 的话，请在充电时从 设置 → 原始数据 复制导出，贴到 #13。\n- 充电预估无法知道是否开启了充电上限或优化电池充电。如果开着，电池会在上限前停下，\"充到 100%\"的时间就不准。\n\n---\n\n## Improvements\n\n- **Temperatures can be shown in Fahrenheit.** Settings → Units offers Automatic, °C or °F. Automatic follows your region and the Temperature option under Settings › General › Language & Region, so if your region uses Fahrenheit you will see °F straight after updating. Every page, the charts, the heat map, the floating meter, the Live Activity and the widget follow the setting; Raw data still shows the sensors' own °C. (#25)\n- **Charge forecast.** While charging, the Power page shows how long until 80% and until 100%, and roughly when. It is worked out from how fast the battery level is actually rising, so it does not depend on the battery energy setting; it appears once the level has moved twice, usually within a few minutes. Past 80% it follows a typical charging curve and is approximate. (#27)\n- **Version number.** Settings → About shows the installed version, and the first line of the Raw data dump includes it. (#27)\n- **iPad layout.** On an iPad in landscape, and a 13-inch in portrait, every page uses two columns; narrower windows keep one. A session's detail page in History no longer stretches edge to edge on an iPad. (#22)\n- **iPad heat map.** On an iPad the Thermal page draws an iPad, with the zones placed as in an iPad Pro 11-inch: logic board down the middle, a battery cell either side, the charge IC by the USB-C port. The Devices page and Settings use iPad icons too. (#13, #22)\n\n## Fixes\n\n- Thermal: the CPU-cluster (`pACC`, `eACC`) and image-processor (`ISP`) sensors used to land under \"Other sensors\"; they now count as the SoC, and the SoC zone's temperature includes them. On an iPhone 11, run-together sensor names such as `FrontCameraDie` and `BCMLBSkin` were filed in the wrong zone (the front camera as chassis); names are now split into words before they are matched. (#13, #14)\n- Adapter: the one-sample note always showed in English in the Chinese interface; it is now translated.\n\n## Notes\n\n- The iPad changes were checked in the simulator only — I do not have an iPad. If something looks wrong on yours, copy the dump from Settings → Raw data and report it.\n- The low \"from charger\" reading on an iPad (#13) is not fixed yet: finding which sensor carries the rest of the input needs a Raw data dump taken **while charging**. If you have an iPad, please copy one from Settings → Raw data while it charges and post it on #13.\n- The charge forecast cannot tell whether a charge limit or Optimized Battery Charging is on. If one is, the battery stops short and the time to 100% will be wrong.\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.6.0...v1.7.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "size": 3374224,
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
           "minOSVersion": "17.0"
         }
       ]
@@ -656,11 +656,11 @@
       "tintColor": "#D0E0F0",
       "versions": [
         {
-          "version": "1.0.63",
-          "date": "2026-12-05T11:58:51Z",
-          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
-          "size": 35833118,
+          "version": "1.0.64",
+          "date": "2026-12-06T04:49:53Z",
+          "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### 修复\n\n- 评论区「删除这条评论？」的确认框从这条评论的 ⋮ 旁边弹出，不再跑到列表顶上或左上角。\n- AVPlayer 内核：「自动画中画」关着时，回桌面不再自己进小窗，和 mpv 内核一致。\n- AVPlayer 内核：「更多 → 画中画」按钮恢复可用。\n- 全屏面板里的「隔空播放」不再自己闪出一个高亮框。\n- 换回默认主题后，「我的」等分组列表的卡片之间不再露出白条；主题页「使用中」那一行的分隔线补全。\n- 观看记录、关注等带搜索框的页面，从左边缘滑动返回又取消后，不再变成大标题。\n- iOS 17 上首页长按卡片弹菜单时，如果卡片已经不在屏幕上，不再闪退。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
+          "size": 35911770,
           "minOSVersion": "17.0"
         }
       ]
@@ -687,6 +687,39 @@
   ],
   "news": [
     {
+      "appID": "com.zephyr.breeze",
+      "title": "Breeze 3.1.3 · 06 Dec 2026",
+      "identifier": "Breeze-release-v3.1.3",
+      "caption": "Breeze 3.1.3 is available.",
+      "date": "2026-12-06T05:42:29Z",
+      "tintColor": "#E23B38",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"
+    },
+    {
+      "appID": "org.zhaohe.MiniWatts",
+      "title": "MiniWatts 1.7.1 · 06 Dec 2026",
+      "identifier": "MiniWatts-release-v1.7.1",
+      "caption": "MiniWatts 1.7.1 is available.",
+      "date": "2026-12-06T05:02:49Z",
+      "tintColor": "#30E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MiniWatts/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.7.1"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "轻哩 1.0.64 · 06 Dec 2026",
+      "identifier": "轻哩-release-v1.0.64",
+      "caption": "轻哩 1.0.64 is available.",
+      "date": "2026-12-06T04:49:53Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.64"
+    },
+    {
       "appID": "moye.MeloX",
       "title": "MeloX 1.6.0 · 05 Dec 2026",
       "identifier": "MeloX-release-v1.6.0",
@@ -696,17 +729,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
       "notify": true,
       "url": "https://github.com/youshen2/MeloX/releases/tag/v1.6.0"
-    },
-    {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "轻哩 1.0.63 · 05 Dec 2026",
-      "identifier": "轻哩-release-v1.0.63",
-      "caption": "轻哩 1.0.63 is available.",
-      "date": "2026-12-05T11:58:51Z",
-      "tintColor": "#D0E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.63"
     },
     {
       "appID": "com.hghubx.app",
@@ -740,17 +762,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/cilicili/images/news.png",
       "notify": true,
       "url": "https://github.com/Rone89/cilicili/releases/tag/v2.0.1"
-    },
-    {
-      "appID": "com.zephyr.breeze",
-      "title": "Breeze 3.1.2 · 01 Dec 2026",
-      "identifier": "Breeze-release-v3.1.2",
-      "caption": "Breeze 3.1.2 is available.",
-      "date": "2026-12-01T15:26:28Z",
-      "tintColor": "#E23B38",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.2"
     },
     {
       "appID": "com.imxieyi.andarium",
@@ -916,17 +927,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Placard/images/news.png",
       "notify": true,
       "url": "https://github.com/frs0n/placard/releases/tag/v2.0.3"
-    },
-    {
-      "appID": "org.zhaohe.MiniWatts",
-      "title": "MiniWatts 1.7.0 · 07 Nov 2026",
-      "identifier": "MiniWatts-release-v1.7.0",
-      "caption": "MiniWatts 1.7.0 is available.",
-      "date": "2026-11-07T08:08:32Z",
-      "tintColor": "#30E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MiniWatts/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.7.0"
     },
     {
       "appID": "com.husk.app",
