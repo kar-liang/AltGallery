@@ -16,11 +16,11 @@
       "tintColor": "#60C0F0",
       "versions": [
         {
-          "version": "3.5.7",
-          "date": "2026-12-06T17:36:13Z",
-          "localizedDescription": "# HGhubX v3.5.7\n\n本版继 `v3.5.5` 后正式发布（`v3.5.6` 因 iOS 与 HarmonyOS 打包报错未对外发版），新增视频源插件异步执行、严格 HTTPS 子域通配符与白名单播放请求头，提供全端零权限无痕「浏览源站」兜底窗口，升级完整 Android Material Design 3 动态主题与 Windows NSIS 原地免卸载覆盖安装向导，并修复 iOS 取消静音被动暂停、浅色模式全黑界面系统栏图标发黑、收藏筛选乱序及 iOS/HarmonyOS 构建问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **视频源插件异步方法、HTTPS 子域通配符与安全播放请求头（#517）**：QuickJS 插件沙箱支持 `async`/`Promise` 方法在超时窗口内自动解析；`manifest.network.origins` 与 `mediaOrigins` 上限扩至 64 项并支持严格 `https://*.<domain>.<tld>` 通配符；`PlayInfo.headers` 支持白名单 `Referer` 与 `User-Agent`（剥离敏感凭据并在切线、切源时自动隔离）。\n2. **全端零权限无痕「浏览源站」独立窗口兜底（#523）**：针对启用浏览器校验的源站，报错恢复操作栏与「设置 → 视频源」单源更多菜单新增「浏览源站」，在桌面端（Windows / macOS / Linux）与移动端（Android / iOS / HarmonyOS）应用内打开零 IPC 权限、锁死当前源域名白名单且拦截广告弹窗的无痕浏览窗，关闭即清痕且不触碰主界面本地数据。\n3. **Android Material Design 3 完整动态主题与组件形态（#516）**：Android 14+（API 34+）读取系统原生表面容器与轮廓色阶令牌，开启「Material You 动态取色」后同步应用 MD3 圆角形态、交互状态层及各功能浮层配色。\n4. **Windows NSIS 原地免卸载覆盖升级与品牌化卸载向导（#522）**：双击新版 `x64-setup.exe` 升级时直接原地覆盖安装并保留原目录与本地数据（不再默认调起旧卸载器），卸载向导 1:1 补齐品牌图标、2× HiDPI 侧栏与顶栏图、四步向导及简中/繁中/英文语言自动继承。\n\n## 修复\n1. **iOS 播放中取消静音立即暂停（#524）**：iOS 实机静音后再次点开声音触发音频会话自中断导致暂停 -> 静音态停止宿主活跃抢占，取消静音时串行切换宿主 `Playback` 会话并抑制过渡窗被动中断。\n2. **浅色模式下全黑视频页与扫码页系统栏图标发黑（#518）**：Android 与 HarmonyOS 浅色模式停留在首页视频流、播放页或全屏扫码页时状态栏与导航栏图标发黑难辨认 -> 进入全黑媒体或取景界面自动保持浅色系统栏图标，离开或旋转后无损恢复。\n3. **「我的收藏」启用状态筛选后顺序被打乱（#519、#521）**：「我的 → 我的收藏」开启观看状态或连载状态筛选后不再按收藏先后排列 -> 筛选仅按条件过滤条目，严格保持原收藏顺序。\n4. **iOS 与 HarmonyOS 打包构建失败（#527）**：移除 `src-tauri/tauri.conf.json` 中与 Tauri 默认模板重复的 `WebKit` 框架声明，并修正 `SourceBrowserSheet.ets` 中 ArkUI 全局 `DismissDialogAction` 与 `DismissReason` 引用。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3005007`），可从 `v3.5.x`/`v3.4.x` 直接覆盖升级，保留全部本地数据。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.5.1`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos；感谢问题反馈者 `enjue`。\n\n## 验证\n- [PR #525 合并树标准版 CI #47677238307](https://github.com/zxsos/HGhubX/actions/runs/47677238307)、[TV CI #47677238299](https://github.com/zxsos/HGhubX/actions/runs/47677238299) 与 [PR #527 CI](https://github.com/zxsos/HGhubX/pull/527)（`Frontend build`、`Rust check and test`、`Browser smoke 1/4–4/4`、`Playback core/extended`、`Validate i18n packs`）全量通过。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-          "size": 6253778,
+          "version": "3.6.0",
+          "date": "2026-12-07T06:23:40Z",
+          "localizedDescription": "# HGhubX v3.6.0\n\n本版带来 Android 端原生 Material Design 3 Expressive 视觉与交互体系升级，同步完成覆盖前端冷启动、播放切集、本地媒体流转发、QuickJS 插件沙箱与 Rust 核心的全栈性能优化，并集中修复多平台后台耗电发热、空闲唤醒、原生媒体会话泄漏与 Linux 显卡驱动打包问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见同步发布的独立 `tv-v3.6.0`）。\n\n## 新增与优化\n1. **Android 原生 Material Design 3 Expressive 界面体系与按需样式拆分（#551、#558、#559）**：Android 标准版全面适配 Material Design 3 Expressive 设计语言，重构动态色阶表面、胶囊底部导航栏、顶栏、筛选标签、弹窗、底抽屉、菜单、设置分组卡片、滑块、开关与轻提示；Android 专属 MD3 样式拆分为独立按需样式表，iOS、桌面端、HarmonyOS 与 TV 端零额外加载开销，并将按钮水波纹改为全局单监听器事件委托，消除空闲波纹节点与强制回流。\n2. **全链路冷启动、列表渲染与交互流畅度优化（#545、#546、#550、#552）**：按需懒加载动态取色模块与桌面窗口控件，去重启动期 IPC 并精简本地存储写入；恢复视频卡片记忆化渲染、削减无关 GPU 合成层与列表热路径开销，并将阻塞主线程的 Android JNI 调用与同步 Rust 文件 I/O 移出界面关键路径，滚动与切页更跟手。\n3. **播放切换、本地媒体流与 QuickJS 视频源执行提速（#542、#544、#552、#553、#554）**：切集与切线时复用 HLS 播放实例并按需延迟接入音频分析节点，显著缩短起播与切集等待；本地媒体层新增 MP4 快启 Range 缓存、零拷贝流转发与向量化回环 I/O，并对超大与按字节范围预取增加防护；Rust 核心新增隔离 QuickJS 运行时池、读多写少网络池与异步缓存释放，同时加速 MacCMS/TVBox 订阅导入、AES-CBC 解密与 `htmlQuery` 解析。\n\n## 修复\n1. **多平台发热、后台耗电与空闲 GPU/定时器唤醒（#547、#548、#549、#556、#557）**：此前播放暂停、退入后台或页面静止时仍存在 HLS 继续预载、进度条过渡动画持续合成、后台解码器未挂起、移动端原生媒体会话与观察者泄漏及无用轮询定时器唤醒 -> 暂停时立即停止 HLS 分片拉取，后台挂起解码器并清理原生媒体会话与监听泄漏，移除视频上方的重型毛玻璃模糊、静止状态合成层与空转定时器，显著降低待机与播放发热耗电。\n2. **桌面端双显卡误唤醒、Linux VA-API 打包与后端运行时稳定性（#541、#555、#557）**：Linux Optimus 双显卡笔记本播放时易误唤醒独显、VA-API 打包缺失部分运行时依赖，且局域网发现重试过频、Tokio 工作线程未收口 -> 对双显卡场景限制 VA-API 硬件解码优先级并补齐 Linux 打包配置，局域网发现采用退避策略、延长代理缓存有效期、中止过期预取，并收口 Tokio 运行时线程上限与修复 Rust 会话、媒体及局域网回归问题。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006000`），可从 `v3.5.x`/`v3.4.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见同步发布的独立 `tv-v3.6.0`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [main 合并树标准版 CI #47758788558](https://github.com/zxsos/HGhubX/actions/runs/47758788558)（`Frontend build`、`Rust check and test`、`Browser smoke (1/4)`–`(4/4)`、`Playback (core)`、`Playback (extended)`）、[TV CI #47758788553](https://github.com/zxsos/HGhubX/actions/runs/47758788553) 与 [Publish i18n Packs #47758788491](https://github.com/zxsos/HGhubX/actions/runs/47758788491) 全量通过。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.0/HGhubX_3.6.0_ios.ipa",
+          "size": 6759280,
           "minOSVersion": "15.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.hghubx.app",
-      "title": "HGhub 3.5.7 · 06 Dec 2026",
-      "identifier": "HGhub-release-v3.5.7",
-      "caption": "HGhub 3.5.7 is available.",
-      "date": "2026-12-06T17:36:13Z",
+      "title": "HGhub 3.6.0 · 07 Dec 2026",
+      "identifier": "HGhub-release-v3.6.0",
+      "caption": "HGhub 3.6.0 is available.",
+      "date": "2026-12-07T06:23:40Z",
       "tintColor": "#60C0F0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
       "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.5.7"
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.6.0"
     }
   ]
 }
