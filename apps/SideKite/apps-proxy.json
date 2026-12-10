@@ -1,0 +1,42 @@
+{
+  "name": "SideKite",
+  "subtitle": "SideKite AltStore 源",
+  "description": "Auto-updated AltStore source for SideKite",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/SideKite/icon.png",
+  "website": "https://github.com/zhosix/sidekite",
+  "tintColor": "#1090F0",
+  "apps": [
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "A versatile, elegant, and efficient signing tool for iOS.SideKite，一款全能、美观、高效的 iOS 端签名工具。",
+      "localizedDescription": "A versatile, elegant, and efficient signing tool for iOS.SideKite，一款全能、美观、高效的 iOS 端签名工具。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/SideKite/icon.png",
+      "tintColor": "#1090F0",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2026-12-07T16:58:08Z",
+          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for App Store and TestFlight apps\r\n2. Adds Kite Assistant (AI Agent) to manage and handle everything, including taking direct control of your device, so beginners can make full use of SideKite's powerful features\r\n3. Adds a built-in official software source\r\n4. A wide range of refinements and fixes across features, details, and the overall experience for greater efficiency\r\n\r\n## 更新日志\r\n\r\n1. 新增App Store和TestFlight的app版本降级和解密（脱壳）功能\r\n2. 新增小鸢助手（Ai Agent），管控处理一切，包括直接接管设备，新手也能玩转sidekite强大功能\r\n3. 新增内置官方软件源\r\n4. 一系列问题、功能、细节和体验等优化和修复，体验更好，效率更高",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/sidekite/releases/download/v2.2.5/SideKite_2.2.5.ipa",
+          "size": 52719566,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.zhosix.sidekite",
+      "title": "SideKite 2.2.5 · 07 Dec 2026",
+      "identifier": "SideKite-release-v2.2.5",
+      "caption": "SideKite 2.2.5 is available.",
+      "date": "2026-12-07T16:58:08Z",
+      "tintColor": "#1090F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/SideKite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zhosix/sidekite/releases/tag/v2.2.5"
+    }
+  ]
+}

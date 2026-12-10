@@ -16,11 +16,11 @@
       "tintColor": "#C0F0D0",
       "versions": [
         {
-          "version": "0.5.5-88",
-          "date": "2026-12-10T05:43:26Z",
+          "version": "0.5.7-90",
+          "date": "2026-12-10T07:32:51Z",
           "localizedDescription": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
-          "downloadURL": "https://github.com/kar-liang/XMGO/releases/download/v0.5.5-88/XMGO.ipa",
-          "size": 1600207,
+          "downloadURL": "https://github.com/kar-liang/XMGO/releases/download/v0.5.7-90/XMGO.ipa",
+          "size": 1639859,
           "minOSVersion": "26.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.xmgo",
-      "title": "喜马 Lite 0.5.5-88 · 10 Dec 2026",
-      "identifier": "喜马 Lite-release-v0.5.5-88",
-      "caption": "喜马 Lite 0.5.5-88 is available.",
-      "date": "2026-12-10T05:43:26Z",
+      "title": "喜马 Lite 0.5.7-90 · 10 Dec 2026",
+      "identifier": "喜马 Lite-release-v0.5.7-90",
+      "caption": "喜马 Lite 0.5.7-90 is available.",
+      "date": "2026-12-10T07:32:51Z",
       "tintColor": "#C0F0D0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Lite/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.5.5-88"
+      "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.5.7-90"
     }
   ]
 }
