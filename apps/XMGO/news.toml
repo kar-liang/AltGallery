@@ -1,5 +1,0 @@
-# render_news.py config: python3 tools/render_news.py --out apps/XMGO
-name = "XMGO"
-tagline = "XMGO ios 第三方喜马拉雅免费听书 app，跳"
-
-[colors]
