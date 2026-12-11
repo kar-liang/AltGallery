@@ -247,6 +247,25 @@
       ]
     },
     {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HentaiPark/icon.png",
+      "tintColor": "#C06040",
+      "versions": [
+        {
+          "version": "0.15.6",
+          "date": "2026-12-05T19:42:57Z",
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- Android 可以从 Pornhub 作者页按原站顺序播放全部视频，也可以从书架继续上次的队列和进度。无痕播放时，队列位置仅保留在当前会话中。\r\n\r\n### 修复\r\n- 修复查看开源许可证后界面意外变成英文的问题。跟随系统语言时，世界书术语也会随语言切换。\r\n- 修复应用检查更新时提示“软件版本信息无效”的问题。\r\n- 修复 Windows 上部分 AI 短剧无法获取播放地址，以及站点请求失败时看不到原始错误提示的问题。\r\n- 修复 Windows 打开站点后关闭窗口可能卡在“应用正在关闭”的问题。\r\n- Windows 快捷方式、任务栏、标题栏和安装程序现在显示应用图标。\r\n\r\n### 插件更新\r\n- Pornhub 0.0.14 支持逐页浏览作者的完整视频列表。\r\n\r\n### 注意事项\r\n- 如果旧版应用提示“软件版本信息无效”，请从本次 GitHub 发布页下载适合设备的安装包并覆盖安装。\r\n\r\n## English\r\n\r\n### New\r\n- On Android, play all videos from a Pornhub creator in their original order, or resume the queue and playback position from your library. In incognito mode, your queue position is kept only for the current session.\r\n\r\n### Fixes\r\n- Opening the license page no longer switches the interface to English. Worldbook terms now update when the app follows a system language change.\r\n- Fixed an error that reported invalid version information when checking for app updates.\r\n- Fixed playback links failing to load for some AI dramas on Windows and restored the original error message when a site request fails.\r\n- Fixed a Windows shutdown hang that could occur after opening a site.\r\n- Windows shortcuts, the taskbar, the title bar and the installer now show the app icon.\r\n\r\n### Plugin updates\r\n- Pornhub 0.0.14 supports browsing a creator’s full video list page by page.\r\n\r\n### Notes\r\n- If an older version reports invalid version information, download the package for your device from this GitHub release and install it over your existing copy.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "HGhub",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
@@ -852,6 +871,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MiniWatts/images/news.png",
       "notify": true,
       "url": "https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.7.1"
+    },
+    {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.15.6 · 05 Dec 2026",
+      "identifier": "HentaiPark-release-v0.15.6",
+      "caption": "HentaiPark 0.15.6 is available.",
+      "date": "2026-12-05T19:42:57Z",
+      "tintColor": "#C06040",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6"
     },
     {
       "appID": "moye.MeloX",

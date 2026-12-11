@@ -1,0 +1,5 @@
+# render_news.py config: python3 tools/render_news.py --out apps/HentaiPark
+name = "HentaiPark"
+tagline = "跨平台成人内容聚合客户端：图集、视频、音声、小说与游"
+
+[colors]
