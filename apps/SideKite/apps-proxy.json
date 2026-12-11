@@ -16,11 +16,11 @@
       "tintColor": "#1090F0",
       "versions": [
         {
-          "version": "2.2.5",
-          "date": "2026-12-07T16:58:08Z",
-          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for App Store and TestFlight apps\r\n2. Adds Kite Assistant (AI Agent) to manage and handle everything, including taking direct control of your device, so beginners can make full use of SideKite's powerful features\r\n3. Adds a built-in official software source\r\n4. A wide range of refinements and fixes across features, details, and the overall experience for greater efficiency\r\n\r\n## 更新日志\r\n\r\n1. 新增App Store和TestFlight的app版本降级和解密（脱壳）功能\r\n2. 新增小鸢助手（Ai Agent），管控处理一切，包括直接接管设备，新手也能玩转sidekite强大功能\r\n3. 新增内置官方软件源\r\n4. 一系列问题、功能、细节和体验等优化和修复，体验更好，效率更高",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/sidekite/releases/download/v2.2.5/SideKite_2.2.5.ipa",
-          "size": 52719566,
+          "version": "2.2.6",
+          "date": "2026-12-10T13:27:48Z",
+          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for delisted App Store apps\r\n2. Deeply refines and upgrades Kite Assistant to handle and manage everything—including direct device control—so even beginners can master SideKite's powerful features\r\n3. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\r\n\r\nTips: Delisted LocalDevVPN can be downloaded directly from Purchased Apps in SideKite (without decryption) and installed directly without signing, or shared with others who can import it on SideKite's Signed Files page and install via Full Local or Semi-Local mode (permanent installation, no signing required).\r\n\r\n## 更新日志\r\n\r\n1. 新增已下架app版本降级和解密（脱壳）功能\r\n2. 全面深入优化小鸢助手，管控处理一切问题，包括直接操控你的设备，新手也能玩转sidekite强大功能\r\n3. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高\r\n\r\nTips：已下架的localdevvpn可在sidekite里直接通过已购项目下载localdevvpn（不解密），并且不需要签名可以直接安装，或者直接分享给别人，别人导入sidekite已签名文件页面直接通过完全本地或半本地安装（永久安装，不需要签名）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/sidekite/releases/download/v2.2.6/SideKite_2.2.6.ipa",
+          "size": 58283977,
           "minOSVersion": "17.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.zhosix.sidekite",
-      "title": "SideKite 2.2.5 · 07 Dec 2026",
-      "identifier": "SideKite-release-v2.2.5",
-      "caption": "SideKite 2.2.5 is available.",
-      "date": "2026-12-07T16:58:08Z",
+      "title": "SideKite 2.2.6 · 10 Dec 2026",
+      "identifier": "SideKite-release-v2.2.6",
+      "caption": "SideKite 2.2.6 is available.",
+      "date": "2026-12-10T13:27:48Z",
       "tintColor": "#1090F0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/SideKite/images/news.png",
       "notify": true,
-      "url": "https://github.com/zhosix/sidekite/releases/tag/v2.2.5"
+      "url": "https://github.com/zhosix/sidekite/releases/tag/v2.2.6"
     }
   ]
 }

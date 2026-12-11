@@ -1,0 +1,5 @@
+# render_news.py config: python3 tools/render_news.py --out apps/iReloc
+name = "iReloc"
+tagline = "iOS accessory-level locati"
+
+[colors]
