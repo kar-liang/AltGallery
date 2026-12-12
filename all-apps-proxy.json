@@ -107,12 +107,12 @@
       "tintColor": "#0077B6",
       "versions": [
         {
-          "version": "5.2.5",
-          "buildVersion": "261113",
-          "date": "2026-11-18T12:04:44Z",
-          "localizedDescription": "本次更新重点优化手机端打开番剧详情和返回的体验，新增本地字体导入，并更新四个内置播放源。\r\n\r\n### 界面与交互\r\n\r\n- **优化番剧详情转场。** 点击卡片后，圆角小窗口从封面位置逐渐铺满全屏，返回时收回卡片。适配 Android 预测性返回和 iOS 侧滑返回手势。\r\n- **支持导入自定义字体。** 在「设置 → 外观 → 导入字体」选择本地 `.ttf` 或 `.otf` 文件，重启应用后会恢复已导入的字体。\r\n- **调整移动端底部导航。** 优化拖动切换和随滚动收起、显示的交互。社区发帖按钮随底栏一同收起。\r\n\r\n### 性能优化/修复\r\n\r\n- 优化 Android 首页触摸采样和海报网格绘制，减轻慢速滚动时的细节抖动。\r\n- 减少封面加载、详情刷新和播放选源时的重复处理。内存紧张时释放部分后台标签页。\r\n- 修复ios和macos异常播放器黑屏的问题。\r\n\r\n### 播放\r\n\r\n- 修复部分 HLS 视频因上游返回重复响应头而无法正常读取分片的问题。\r\n\r\n### 平台兼容\r\n\r\n- 统一 Android 各架构安装包的版本号，避免同一版本因架构不同而被识别为不同构建。\r\n- 同步 iOS 和 macOS 的媒体库与播放器渲染插件版本，并更新 Windows 打包流程以兼容六位构建号。\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.4+1101...5.2.5+261113",
-          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
-          "size": 23563780,
+          "version": "5.3.0",
+          "buildVersion": "261211",
+          "date": "2026-12-12T12:32:00Z",
+          "localizedDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏。（#44，@Yullieuli）\r\n- 修复 Bangumi 同步中断或返回不完整列表时可能误删收藏的问题。切换账号后，各账号的待同步修改分别保存。\r\n- 观看历史按番剧归并，可展开查看每一集的记录，也可按作品多选删除。切换播放源后，同一部番剧的记录仍可一起查看。（#44，@Yullieuli）\r\n\r\n### 搜索与播放源\r\n\r\n- 重做播放源选择面板，集中显示目标集数、搜索进度和可即播线路。多个来源指向同一视频地址时会合并展示，仍可手动选择来源与线路。\r\n- 优化自动换源。播放失败时先刷新当前地址，再尝试同一集的其他线路和匹配片源。手动选源优先，减少同名作品、不同季度之间的误匹配。\r\n- 聚合搜索现在会陆续显示各来源的结果。单个来源搜索失败时可直接重试，遇到站点验证时可在应用内打开验证页，完成后继续搜索。（#44，@Yullieuli）\r\n- 优化规则中心的订阅刷新与规则选择。同一规则出现在多个订阅中时，优先采用可下载的较新版本。\r\n\r\n### 下载与媒体库\r\n\r\n- 修复批量缓存可能选错集数或线路的问题。任务沿用提交时的选择，关闭选集面板或继续换源播放后，下载仍可在后台进行。\r\n- 优化 HLS 断点续传。重试时复用与当前播放列表匹配的已下载分片，修复部分按字节范围切片的视频下载不完整的问题。\r\n- 修复部分 HLS 片源预加载下一集时混用两集分片的问题。优化磁力链接与种子的边下边播，拖动进度时优先下载目标位置所需的数据。\r\n- 修复 WebDAV 目录名含空格、`#` 或 `?` 时可能无法打开的问题。目录读取失败可直接重试，空目录和没有可播放文件的目录会分别提示。\r\n\r\n### 平台与界面\r\n\r\n- Windows 首页新增「继续观看」，优先显示今日更新的番剧。点击可从上次位置续播，已看完当前集时可接着播放下一集。（#44，@Yullieuli）\r\n- Windows 播放器支持滚轮调节播放音量，全屏时鼠标静置会自动隐藏。倍速、画面、投屏和「一起看」统一使用侧边面板，手机竖屏时从底部打开。（#44，@Yullieuli）\r\n- 移除 Windows 实验室中的 DLSS 5 视频增强及其帧生成选项。修复 AnimeJaNai「同帧对比」期间切集后仍等待上一集画面的问题。\r\n- Android 新增 `gpu-next` 视频渲染选项，设备不兼容时自动回退到 `gpu`。\r\n- 优化 Android TV 遥控器操作，方向键可快进、快退，返回键逐层收起选集面板和播放控件。刷新登录二维码后旧码失效，关闭日志导出窗口时会结束临时分享。\r\n\r\n### 首页、社区与应用更新\r\n\r\n- 优化首页轮播、排行榜和长评论列表的加载与滚动，减少重复请求。切换标签页后保留浏览位置。\r\n- 修正更新时间表中深夜放送和跨日上线的归属，改善周日深夜与下周一交界处的剧集显示。\r\n- 修复社区评论连续点击时重复发送的问题。发送失败会保留草稿，发送期间新输入的文字也会保留。\r\n- 应用线路切换即时生效。番剧详情、放送表等公开接口暂时不可用时，会自动尝试备用线路。（#44，@Yullieuli）\r\n- 更新服务暂时不可用时，自动从 GitHub Releases 检查当前平台的版本。修复已安装最新版仍可能收到强制更新提示的问题。（#44，@Yullieuli）\r\n- 重整手机、桌面与 TV 共用的播放逻辑。\r\n## What's Changed\r\n* fix(player): 按集号定位剧集、支持长按标记看过，修复追番无响应 by @Yullieuli in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n## New Contributors\r\n* @Yullieuli made their first contribution in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.5+261113...5.3.0+261211",
+          "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
+          "size": 23663604,
           "minOSVersion": "13.0"
         }
       ]
@@ -362,11 +362,11 @@
       "tintColor": "#EC4949",
       "versions": [
         {
-          "version": "0.4.1",
-          "date": "2026-12-11T14:03:53Z",
-          "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#258, #255).\n- **macOS**: entering or leaving a playlist no longer flickers (#258, #255).\n- **macOS**: card grids no longer break their columns when the sidebar is shown or hidden (#253).\n- **iOS**: the comments page opened from the lyrics is no longer empty, and the Personal FM, artist and podcast play buttons respond again (#258, #257, #259).\n- **iOS**: lyric lines no longer show twice at line changes, and Daily Recs no longer shows its title twice (#258, #254).\n- **iOS**: Import Source in Settings looks like the other rows, and testing a custom source right after importing it no longer reports a failure (#261).\n\n### Improved\n\n- **macOS**: the first opening of Now Playing after launch is smoother, and showing or hiding the sidebar costs less (#252, #253).\n\n---\n\n### 新增\n\n- **下载**：可以单独设置下载音质（默认跟随播放音质）；网易云不让下载的歌会从已启用的音源下载，校验通过后才保存（#260、#256）。\n- **下载**：已下载的歌曲可以导出为「歌手 - 歌名」文件，macOS 存到指定文件夹，iOS 通过分享面板（#260、#256）。\n\n### 修复\n\n- **歌词**：重新打开应用后，歌词会马上显示，不用再等 4–5 秒（#254）。\n- **macOS**：设置里的开关改用应用的红色，不再是系统蓝；「空间音频」说明会占满整行（#258、#255）。\n- **macOS**：进入或返回歌单时不再闪烁（#258、#255）。\n- **macOS**：显示或隐藏侧边栏时，卡片网格不再错位（#253）。\n- **iOS**：从歌词右滑打开的评论页不再是空的，私人漫游、歌手和播客的播放按钮可以正常点了（#258、#257、#259）。\n- **iOS**：换行时歌词不再出现重影，每日推荐的标题不再显示两遍（#258、#254）。\n- **iOS**：设置里的「导入音源」和其他行样式一致，导入后马上点「测试」也不会再报失败（#261）。\n\n### 改进\n\n- **macOS**：启动后第一次打开播放页更流畅，显示或隐藏侧边栏的开销更小（#252、#253）。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
-          "size": 4771288,
+          "version": "0.4.2",
+          "date": "2026-12-12T09:20:32Z",
+          "localizedDescription": "### Fixed\n\n- **AutoMix**: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n---\n\n### 修复\n\n- **AutoMix**：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
           "minOSVersion": "16.0"
         }
       ]
@@ -410,11 +410,11 @@
       "tintColor": "#E01F2D",
       "versions": [
         {
-          "version": "1.6.0",
-          "date": "2026-12-05T12:37:23Z",
-          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.0`\n- Commit：`8dc1142308582a4e26e11598bd0d26e6418365a9`\n- 构建编号：`188`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了仅含 iPhone 和 iPad 应用的 IPA，可在 CI 构建和 GitHub Release 中与含 Apple Watch 应用的版本按需选择\n- 增加了网易云音乐扫码和短信验证码登录，可切换到官方网页继续登录\n- 增加了独立的音乐插件源设置，支持 QQ 音乐扫码登录和插件提供的网页登录，搜索与播放可沿用已登录的账号\n- 增加了首页、音乐库和底部标签栏的独立显示开关与排序，同一页面可在多处显示，首页的推荐也可隐藏或移动\n- 增加了歌单、排行榜和专辑曲目列表的封面展示，封面与序号并排显示，可在通用设置中关闭\n- 增加了锁屏全屏封面，可在系统播放设置中开启。支持网易云动态封面，没有动态素材时显示静态封面（感谢 @Hurt-In-Dream）\n- 增加了锁屏和控制中心的歌曲收藏按钮，可收藏或取消收藏当前播放的网易云歌曲\n- 增加了播放器内的 AirPlay 输出选择，连接 AirPlay 设备时歌词会按系统报告的输出延迟自动对齐\n- 增加了对第三方开源歌词库 MelismaKit 的支持，可在歌词外观设置中启用。支持逐字高亮、暂停时查看歌词，以及点按跳转时的逐行跟随动画。开启歌词模糊时，自动换行会同时虚化上一句的原文和翻译\n- 增加了播放器外观中的背景渲染画质选项，可在自动、高、标准和低之间选择以平衡观感与续航\n- 修复了 iPad 播放器歌词栏边缘裁掉间奏圆点和逐字高亮的问题\n- 修复了 iPad 常规宽度下从侧栏或顶部标签打开搜索时页面空白的问题\n- 修复了 iPad 底部迷你播放器在旋转屏幕或调整窗口大小时，歌曲可能从头播放的问题\n- 修复了私人漫游只播放首批歌曲的问题。播放到队尾或向下浏览队列时会继续获取推荐\n- 修复了点击音乐插件源的信息按钮后，详情页可能立即关闭的问题\n- 修复了 QQ 音乐插件搜索提示 UNAVAILABLE 的问题。主搜索不可用时，会显示 QQ 音乐搜索建议中的匹配歌曲\n- 修复了逐字强调时歌词字体容易抖动，以及点按歌词跳转时有时缺少相邻歌词依次跟随动画的问题\n- 优化了歌词滚动与换行动效的流畅度，减少进度同步和逐帧渲染带来的卡顿\n- 优化了 Apple Music、流光和模糊封面背景的性能与功耗，预烘焙背景模糊并按系统电量与温控自动调整渲染负载\n\n## English\n\n- Added an iPhone and iPad only IPA to CI builds and GitHub Releases alongside the IPA that includes the Apple Watch app\n- Added QR code and SMS sign-in for NetEase Cloud Music, with the official website available as an alternative\n- Added dedicated Music Sources settings with QR and web sign-in. Search and playback use the account signed in to each source, including QQ Music\n- Added independent visibility and ordering for pages in Home, Library, and the tab bar. Pages can appear in multiple locations, and For You can be moved or hidden on Home\n- Added artwork alongside track numbers in playlists, charts, and albums, with an option to hide it in General settings\n- Added optional full-screen Lock Screen artwork with animated NetEase covers and a static fallback (thanks to @Hurt-In-Dream)\n- Added a Lock Screen and Control Center button to favorite or unfavorite the current NetEase song\n- Added an AirPlay route picker to the player and automatic lyric timing compensation for AirPlay output latency\n- Added the third-party open-source MelismaKit renderer in Lyrics Appearance, with word-by-word highlighting, lyrics visible while paused, and cascading line motion when tapping a lyric. With lyric blur enabled, the previous line and its translation blur together as playback moves on\n- Added a Background Render Quality option in Player Appearance (Automatic, High, Standard, Low) to balance visual detail and battery life\n- Fixed clipped interlude dots and word highlights at the edge of the iPad lyrics panel\n- Fixed a blank Search page when opened from the sidebar or top tab bar on iPad\n- Fixed songs sometimes restarting when rotating an iPad or resizing its window with the mini player visible\n- Fixed Personal FM stopping after its first batch. Playing to the end or scrolling down the queue fetches more recommendations\n- Fixed music source details sometimes closing immediately after tapping the Info button\n- Fixed QQ Music searches failing with UNAVAILABLE. When the main search is unavailable, matching tracks are retrieved from QQ Music search suggestions\n- Fixed text jitter during word-by-word emphasis and cases where tapping a lyric to seek skipped the cascading follow animation\n- Improved lyrics scrolling and animation smoothness with steadier playback timing and lighter per-frame rendering\n- Improved performance and power efficiency for Apple Music, Flowing Light, and Blurred Artwork backgrounds with pre-baked blur, bounded GPU rendering, and adaptive frame rates",
-          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
-          "size": 34402925,
+          "version": "1.6.1",
+          "date": "2026-12-12T07:52:42Z",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.1`\n- Commit：`0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- 构建编号：`199`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了播放页悬浮窗歌词按钮的显示开关，隐藏后可将投送按钮从音量条右侧移到该位置\n- 增加了悬浮窗歌词背景不透明度设置，可将歌词背景调至透明，画中画窗口的实际底色取决于系统\n- 增加了歌曲和专辑的 🅴 标志，方便在搜索、曲目列表和播放页区分露骨内容版本\n- 修复了网易云音乐登录二维码失效的问题\n- 修复了歌曲播放结束或切歌后，听歌时长未正确上报到网易云音乐的问题\n- 修复了自上传且未匹配网易云曲库的网盘歌曲无法显示内嵌歌词的问题\n- 修复了大歌单随机播放容易重复开场的问题。网易云歌曲按云端顺序播放，起点会避开最近听过的歌曲，收藏歌曲页也可直接随机播放\n- 优化了 MelismaKit 歌词的排版和滚动效果，长按歌词可直接分享选中的句子（感谢 @kmgcc）\n- iOS 默认开启 MelismaKit 歌词渲染，保留已保存的开关设置\n\n## English\n\n- Added an option to hide the Floating Lyrics button in the player and move AirPlay from the volume slider to its place\n- Added a background opacity slider for floating lyrics. The lyrics background can be fully transparent, while the system controls the Picture in Picture window backdrop\n- Added an 🅴 badge to distinguish explicit songs and albums in search results, track lists and the player\n- Fixed invalid QR codes when signing in to NetEase Cloud Music\n- Fixed listening time reporting to NetEase Cloud Music when a track finishes or is skipped\n- Fixed missing embedded lyrics for Cloud Drive uploads without a matching NetEase catalog track\n- Fixed repetitive openings when shuffling large playlists. NetEase tracks follow the cloud order, starting past recently played songs. Shuffle is also available in Liked Songs\n- Improved MelismaKit lyrics layout and scrolling. Touch and hold a line to share it (thanks to @kmgcc)\n- MelismaKit is now enabled by default on iOS. Your saved preference is preserved",
+          "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+          "size": 34588870,
           "minOSVersion": "26.0"
         }
       ]
@@ -613,11 +613,11 @@
       "tintColor": "#1E5A96",
       "versions": [
         {
-          "version": "0.9.51",
-          "date": "2026-12-10T17:56:22Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is kept in **File Backups**. It's off by default and remembered once you turn it on; it only acts while **Allow Uploads** is on, which still starts off each time. Folders are never replaced. ([#90](https://github.com/kolbicz/WQFiles/issues/90))\n\n## Fixed\n\n- **App Store Icons:** apps sold only in another country's store (for example China-only apps on a US device) kept the placeholder; WQ Files now also asks the store of your device language. A Wi-Fi login page or other bad answer no longer marks apps as \"not in the App Store\" for a week.\n- **SQLite databases:**\n  - Restoring a database with its `-wal` over one with an empty `-wal` left out the changes in the `-wal`.\n  - Moving or renaming a database away from a `-wal` that still holds changes is refused now. Select the database and its `-wal` together to move them.\n  - After an edit or delete in a table with triggers, the list showed old values for other rows.\n- **Unsaved edits and New Design:** switching **New Design** threw away unsaved changes in another tab. It asks first now.\n- **Large text files opened as hex** when the 4 MB preview cut fell inside a character (common in Chinese, Japanese or emoji text).\n- **ZIP extraction** kept no permissions: scripts lost their executable bit and private files became readable to all.\n- **Import** could overwrite a file that changed after you confirmed replacing it.\n- **Hex viewer:** a search started before saving could jump to a match in the old bytes.\n- **Wi-Fi Sharing:** **Stop** now ends downloads already running; a folder ZIP that had to skip unreadable files says so in its name; and what it sends is checked to still be inside the shared folder.\n- **Cache Cleaner** empties only the folder it scanned, never one put in its place since.\n- **Custom inspectors:** a value that throws could crash WQ Files; a name starting with \" .\" installed hidden; names differing only by `/` or `:` replaced each other.\n- **Simplified Chinese:** the messages after an interrupted restore said it had completed; they now say the data was put back.\n\n## Changed\n\n- **Faster and lighter:** the folder count before a delete, the SQLite table list, Wi-Fi uploads, opening files and App Store downloads all use less memory, disk or main-thread time.\n- **App Store Icons** footer in Settings says what goes to Apple and points to **Choose Icon**.\n- **Translations:** new messages in all 44 languages; clearer German wording. The README lists all 44 languages.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Shortcuts read switch: Earth10514TW. Replace Existing Files idea: nftcworks. Translations: Mr3242-Scripter (30 languages), iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to the user who reported the missing App Store icons. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "size": 3678660,
+          "version": "0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 connections.\n\n## Changed\n\n- **hotd0g's \"connection failed\" says what to do:** error 4097 (and the EPERM refusal from iOS 15) mean the Siri Shortcuts service isn't running or is stuck, not that the signature is wrong. The startup check, the container lists, the hotd0g Local Setup timeout and the Log now say to restart the device, or on a jailbroken device to kill `siriactionsd` (for example with CocoaTop), which starts again on the next connection (#94). The old \"refused this app\" note about signatures is gone.\n- **hotd0g fails fast:** when the service is lost mid-listing, the next folders fail at once instead of each waiting out three timeouts. The startup check logs whether the service answers.\n- **Access Route applies at once:** changing it drops the cached grants and listings, so the new route is used without restarting WQ Files.\n- **Selection toolbar with icons:** Move, Rename, Compress and Delete are icons (folder, pencil, zipper, trash can), as in the Files app. With text, long translations such as Spanish pushed Delete off the screen. VoiceOver still reads their names.\n- **Choose Icon doesn't open the keyboard:** the app name is already filled in and **Search the App Store** runs the search; dragging the list closes the keyboard. It used to cover From Photos and From Files with no way to close it.\n- **Update banner names the newest release:** with an update already known, the start screen asks again (at most every five minutes), so it no longer shows the version it found last time.\n- **Credits:** \"Sandbox escapes: worse_query by @forcequitOS and hotd0g by @lost_fnm\", tappable for both.\n- **Import Files:** when a file you import has the name of something in the folder that WQ Files can't read (a folder, or an unreadable file), the dialog offers **Keep Both** instead of overwriting it. Replacing a readable file works as before, and Import as Backup is unchanged.\n- **Unsaved edits:** Home and tapping the current tab again ask about every screen being closed that has changes, not only the top one.\n- **Faster:** after a backup, import or restore, Apps reads the backups again instead of rescanning every container; a folder is sorted once per listing instead of on every search keystroke.\n\n## Fixed\n\n- **\"worse_query only\" worked the wrong way round:** where hotd0g is the only route nothing opened, and where worse_query works it didn't keep hotd0g out.\n- **Restore:** a backup without a checklist no longer empties a part it doesn't hold (Compare likewise). Pull to refresh and Pause Scan wait while a restore, backup, clear or import runs. If a restore fails, the message says the data was put back to its state from before the restore.\n- **Moving a SQLite database:** a multi-select Move could leave the database at the destination without the rows still in its `-wal` file when that name already existed there. Now the files of a database move together or not at all.\n- **Cache cleaning:** the Cache Cleaner leaves out WQ Files' own folder and skips a folder whose identity wasn't recorded instead of emptying it by path; the Shortcuts cleaning actions only empty the folder they checked. Clear Data checks **Allow Deleting** again before each part.\n- **Plist editor:** a binary plist with shared values could expand to gigabytes when opened; values are counted first.\n- **SQLite:** text that isn't valid UTF-8 shows instead of disappearing; a database opened through `/var` can be saved, and a refused save leaves no backup behind.\n- **Syntax highlighting:** files with many blank lines no longer slow it down; long runs can be cancelled and stop after 4 seconds.\n- **Shortcuts:** Restore App Backup refuses a backup taken while the app was writing; List App Backups lists exactly what Restore App Backup accepts.\n- **iOS 15/16:** empty folders and searches show their message again (No Matches for a search), and editors show Home next to their Back button on iOS 15. On iOS 15 the app database was searched again every 32 seconds.\n- **Translations:** app and backup names, and folder and app names, were swapped in several languages; the note after \"Freed …\" sat mid-sentence in eight; the restore question in German, French, Polish and Turkish read as if the backup would be deleted.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340,
           "minOSVersion": "26.0"
         }
       ]
@@ -694,11 +694,11 @@
       "tintColor": "#C0F0D0",
       "versions": [
         {
-          "version": "0.6.1-95",
-          "date": "2026-12-11T00:28:24Z",
+          "version": "0.6.2-96",
+          "date": "2026-12-12T08:02:42Z",
           "localizedDescription": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/XMGO/releases/download/v0.6.1-95/XMGO.ipa",
-          "size": 1766898,
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/XMGO/releases/download/v0.6.2-96/XMGO.ipa",
+          "size": 1822335,
           "minOSVersion": "26.0"
         }
       ]
@@ -732,11 +732,11 @@
       "tintColor": "#D0E0F0",
       "versions": [
         {
-          "version": "1.0.73",
-          "date": "2026-12-11T23:51:31Z",
-          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.73/LiLite-1.0.73-unsigned.ipa",
-          "size": 38424180,
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n- 评论回复详情页（点「共 N 条回复」进入）：\n  - 推入时不再掉帧。\n  - 返回手势跟手：页面和手指对齐，松手按速度滑出或弹回。\n  - 竖屏评论抽屉和 iPad / Duo 的右侧评论栏也一样（右侧栏还没在真机上试过）。\n- 竖屏评论区的「简介 / 评论」切换：下划线跟着手指滑动，过半就切换，不再等页面停稳才动。\n- 竖屏左滑进 UP 主的视频后弹出的投稿列表改成白底，和评论区一致。\n\n### 修复\n\n- 视频页评论区：在回复详情里往上翻、播放器收成「继续播放」后返回，下面的评论不再空出一大片，返回后也停在收起的位置，不会跳回去。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.74/LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
           "minOSVersion": "17.0"
         }
       ]
@@ -763,15 +763,70 @@
   ],
   "news": [
     {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.63 · 12 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.63",
+      "caption": "WQ Files 0.9.63 is available.",
+      "date": "2026-12-12T20:11:37Z",
+      "tintColor": "#1E5A96",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63"
+    },
+    {
+      "appID": "ani.baka",
+      "title": "AniBaka 5.3.0 · 12 Dec 2026",
+      "identifier": "AniBaka-release-5.3.0+261211",
+      "caption": "AniBaka 5.3.0 is available.",
+      "date": "2026-12-12T12:32:00Z",
+      "tintColor": "#0077B6",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
+      "notify": true,
+      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.3.0+261211"
+    },
+    {
+      "appID": "sb.moe.kumone-ios",
+      "title": "Kumone 0.4.2 · 12 Dec 2026",
+      "identifier": "Kumone-release-v0.4.2",
+      "caption": "Kumone 0.4.2 is available.",
+      "date": "2026-12-12T09:20:32Z",
+      "tintColor": "#EC4949",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Kumone/images/news.png",
+      "notify": true,
+      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.2"
+    },
+    {
+      "appID": "com.karliang.xmgo",
+      "title": "喜马 Lite 0.6.2-96 · 12 Dec 2026",
+      "identifier": "喜马 Lite-release-v0.6.2-96",
+      "caption": "喜马 Lite 0.6.2-96 is available.",
+      "date": "2026-12-12T08:02:42Z",
+      "tintColor": "#C0F0D0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Lite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.6.2-96"
+    },
+    {
+      "appID": "moye.MeloX",
+      "title": "MeloX 1.6.1 · 12 Dec 2026",
+      "identifier": "MeloX-release-v1.6.1",
+      "caption": "MeloX 1.6.1 is available.",
+      "date": "2026-12-12T07:52:42Z",
+      "tintColor": "#E01F2D",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/youshen2/MeloX/releases/tag/v1.6.1"
+    },
+    {
       "appID": "com.liuliuya.PiliNative",
-      "title": "轻哩 1.0.73 · 11 Dec 2026",
-      "identifier": "轻哩-release-v1.0.73",
-      "caption": "轻哩 1.0.73 is available.",
-      "date": "2026-12-11T23:51:31Z",
+      "title": "轻哩 1.0.74 · 12 Dec 2026",
+      "identifier": "轻哩-release-v1.0.74",
+      "caption": "轻哩 1.0.74 is available.",
+      "date": "2026-12-12T07:43:58Z",
       "tintColor": "#D0E0F0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.73"
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.74"
     },
     {
       "appID": "nsk-1695.v-team.cn",
@@ -805,39 +860,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AnimeFlow/images/news.png",
       "notify": true,
       "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.0"
-    },
-    {
-      "appID": "sb.moe.kumone-ios",
-      "title": "Kumone 0.4.1 · 11 Dec 2026",
-      "identifier": "Kumone-release-v0.4.1",
-      "caption": "Kumone 0.4.1 is available.",
-      "date": "2026-12-11T14:03:53Z",
-      "tintColor": "#EC4949",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Kumone/images/news.png",
-      "notify": true,
-      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.1"
-    },
-    {
-      "appID": "com.karliang.xmgo",
-      "title": "喜马 Lite 0.6.1-95 · 11 Dec 2026",
-      "identifier": "喜马 Lite-release-v0.6.1-95",
-      "caption": "喜马 Lite 0.6.1-95 is available.",
-      "date": "2026-12-11T00:28:24Z",
-      "tintColor": "#C0F0D0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Lite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.6.1-95"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.51 · 10 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.51",
-      "caption": "WQ Files 0.9.51 is available.",
-      "date": "2026-12-10T17:56:22Z",
-      "tintColor": "#1E5A96",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51"
     },
     {
       "appID": "com.zhosix.sidekite",
@@ -893,17 +915,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HentaiPark/images/news.png",
       "notify": true,
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6"
-    },
-    {
-      "appID": "moye.MeloX",
-      "title": "MeloX 1.6.0 · 05 Dec 2026",
-      "identifier": "MeloX-release-v1.6.0",
-      "caption": "MeloX 1.6.0 is available.",
-      "date": "2026-12-05T12:37:23Z",
-      "tintColor": "#E01F2D",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MeloX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/youshen2/MeloX/releases/tag/v1.6.0"
     },
     {
       "appID": "com.imxieyi.andarium",
@@ -1003,17 +1014,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Animeko/images/news.png",
       "notify": true,
       "url": "https://github.com/open-ani/animeko/releases/tag/v6.4.1"
-    },
-    {
-      "appID": "ani.baka",
-      "title": "AniBaka 5.2.5 · 18 Nov 2026",
-      "identifier": "AniBaka-release-5.2.5+261113",
-      "caption": "AniBaka 5.2.5 is available.",
-      "date": "2026-11-18T12:04:44Z",
-      "tintColor": "#0077B6",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
-      "notify": true,
-      "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.2.5+261113"
     },
     {
       "appID": "com.karliang.mangadock",
