@@ -1,0 +1,42 @@
+{
+  "name": "WCLab",
+  "subtitle": "WCLab AltStore 源",
+  "description": "Auto-updated AltStore source for WCLab",
+  "iconURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WCLab/icon.png",
+  "website": "https://github.com/huami1314/WCLab",
+  "tintColor": "#00C060",
+  "apps": [
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "iconURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WCLab/icon.png",
+      "tintColor": "#00C060",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.wclab",
+      "title": "WCLab 2.0.3 · 12 Dec 2026",
+      "identifier": "WCLab-release-v2.0.3",
+      "caption": "WCLab 2.0.3 is available.",
+      "date": "2026-12-12T08:55:43Z",
+      "tintColor": "#00C060",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
+    }
+  ]
+}
