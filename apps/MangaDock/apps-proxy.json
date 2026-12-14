@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.4",
-          "date": "2026-11-15T16:13:03Z",
-          "localizedDescription": "## 3.4 (build 140)\n\n修「翻译经常只翻上半页，下半页不翻，然后就跳到下一页去了」。\n\n根子上有三处，每处都正好咬住症状的一段：\n\n- **长图 OCR 只认上半页**：条漫/在线长图一页动辄 800×10000 以上，原来整张图只跑一次 Vision 识别，整图被大幅缩小后下半部分的字先糊掉，下半页经常一个气泡都认不到。改成**分片识别**：高超过 2000px 且明显是长条图的页，切成带 320px 重叠的横片逐片认，坐标换算回整页，重叠区同文同位的行去重。普通页不切，速度不变；分片后识别超时也跟着放宽（每多一片 +20 秒，上限 120 秒）\n- **模型漏条 = 整页判死**：台词按从上到下排，模型漏的偏偏是尾部几条，也就是下半页。以前漏一条就把整页标成「有一部分没翻出来」不再管。现在把没翻出来的块**单独补翻**（最多 2 次），量小、模型不容易再漏；端上翻译后一批失败时，前面已翻好的也不再一起扔掉\n- **失败页永不重试**：三个阅读器的自动翻译以前都只翻「没开始过」的页，一页一旦半翻就永久停在半翻。现在**当前页**（用户正停着看的那页）失败过也允许再翻：条漫当前页最多补 2 次、在线漫画每次到达补 1 次、分页模式翻到落点页会主动翻当前页（以前只靠预载顺带，快速翻页时落点页没人管）。预载页仍然不重试，省 token\n\n另外：旧 OCR 缓存里可能已经存了「只有上半页」的残缺结果，缓存文件换了前缀（`ocr2-`），旧结果自动作废、重新识别，不用手动清缓存。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.4 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.4/MangaDock.ipa",
-          "size": 19224289,
+          "version": "3.6",
+          "date": "2026-12-14T07:30:43Z",
+          "localizedDescription": "## 3.6 (build 142)\n\n在线更新换数据源、资源库不再闪红点、设置页瘦身。\n\n- **在线更新改查 GitHub Release**：以前查的是 WebDAV 上手动维护的清单（latest-ios.json），发了新版还得往 NAS 放一份。现在直接查 GitHub 最新 Release：启动时静默检查（6 小时内不重复），有新版设置页「检查更新」那行会标「有新版 x.x」；更新页能看到这版的更新说明、发布时间和包大小，下载带进度、可取消，下完校验大小和 sha256 再拉起分享面板给 LcSign。GitHub API 配额耗尽时自动走网页重定向兜底查版本。WebDAV 清单和清单地址高级设置一并退役\n- **资源库红点闪烁修复**：以前每次切回资源库都全量 ping、结果直接覆盖圆点，切走时探测被取消会被记成「连不上」，回来先红后绿。现在自动探测每台服务器至少隔 5 分钟（窗口内切页面零请求），重测期间圆点保持上次状态，被取消的探测不写结果；多地址账号逐条试、任意一条通就算在线；正常打开服务器浏览页读到目录就直接点绿，不再额外发探测请求\n- **探测防封**：服务器回 401/403（凭据不对）立刻熔断——不再自动探测，圆点变橙「凭据有问题」，改完凭据或下拉刷新才再试，避免存着旧密码反复撞 NAS 的自动封锁/公益站风控的失败登录计数；网络类失败按 1→2→4…分钟退避。Komga 探测改用轻量端点（只问「我是谁」），不再每次拉整个库列表。顺带修了启动多地址探测一直拿空密码的 bug（密码存在 profile.id 名下，探测却按类型名取），多地址现在真能探出可用地址\n- **设置页移除服务器窗口**：设置里那套服务器表单和资源库的添加页功能重叠，删掉。服务器的添加/编辑/设为当前/删除都在「资源库」：当前默认的那台卡片上会标「当前」，连接诊断搬到添加/编辑页底部（WebDAV）；首次启动改为引导页，选 WebDAV 或 Komga 直接进添加页。清除配置由删卡片覆盖\n- **添加页优化**：在「主机」里粘贴整条地址会自动拆到主机/端口/路径/https 四段；端口有常用快捷（5005/5006、Komga 25600）；连接失败逐条列出每个地址的原因并给对症提示（401 查密码、404 查路径、TLS 查证书）；新增保存成功后直接进那台服务器的浏览页，不用再点一次卡片\n- **测试补充**：版本比较（3.10 > 3.9 这类按段比）、GitHub Release 解析与重定向兜底、探测退避间隔、401/403 识别、地址拆分都锁成用例\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.6 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.6/MangaDock.ipa",
+          "size": 19264793,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.4 · 15 Nov 2026",
-      "identifier": "漫画坞-release-v3.4",
-      "caption": "漫画坞 3.4 is available.",
-      "date": "2026-11-15T16:13:03Z",
+      "title": "漫画坞 3.6 · 14 Dec 2026",
+      "identifier": "漫画坞-release-v3.6",
+      "caption": "漫画坞 3.6 is available.",
+      "date": "2026-12-14T07:30:43Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.4"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.6"
     }
   ]
 }

@@ -20,7 +20,7 @@
           "date": "2026-12-14T05:15:38Z",
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-          "size": 1544181,
+          "size": 1545858,
           "minOSVersion": "16.0"
         }
       ]
