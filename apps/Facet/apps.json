@@ -1,0 +1,42 @@
+{
+  "name": "Facet",
+  "subtitle": "Facet AltStore 源",
+  "description": "Auto-updated AltStore source for Facet",
+  "iconURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Facet/icon.png",
+  "website": "https://github.com/huami1314/Facet",
+  "tintColor": "#F0E0E0",
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "iconURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Facet/icon.png",
+      "tintColor": "#F0E0E0",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1544181,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.2.1 · 14 Dec 2026",
+      "identifier": "Facet-release-v0.2.1",
+      "caption": "Facet 0.2.1 is available.",
+      "date": "2026-12-14T05:15:38Z",
+      "tintColor": "#F0E0E0",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Facet/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.1"
+    }
+  ]
+}
