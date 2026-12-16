@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.12",
-          "date": "2026-12-14T15:29:28Z",
-          "localizedDescription": "## 3.12 (build 148)\r\n\r\n- **字幕页按 MeloX 歌词效果美化**：当前行在屏幕上方焦点处全亮微放大，邻近行按距离渐进模糊变淡，滚动时效果连续跟随；手动翻看停手 4 秒自动回到当前行；广播剧的音乐间奏显示三点进度；背景换成封面氛围模糊\r\n- **封面缩放动画修复**：放大/缩小偶尔生硬跳变的根源是动画触发与状态写入不在同一事务，已改为同帧推导并隔离进度刷新干扰，阴影也不再逐帧重算，两边都顺\r\n\r\n---\r\n\r\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\r\n\r\n```\r\n版本 3.12 · 构建号见包内 Info.plist\r\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.12/MangaDock.ipa",
-          "size": 19923408,
+          "version": "3.35",
+          "date": "2026-12-15T11:58:47Z",
+          "localizedDescription": "## 3.35 (build 171)\n\n- **详情页按进度定位章节**：听过一半但没在播的书进详情，章节页直接定位并高亮上次听到的那章，按钮显示「上次听到」；已听完的书默认落信息页（此前定位只对正在播的书生效，1969 章要自己找）\n- 切换 ABS 账号时先清旧书库再上新账号快照，不再闪一下旧账号的书\n- 简介段落清洗补全：`<p>` 段落转双换行，不再粘成一行\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.35 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.35/MangaDock.ipa",
+          "size": 33301793,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.12 · 14 Dec 2026",
-      "identifier": "漫画坞-release-v3.12",
-      "caption": "漫画坞 3.12 is available.",
-      "date": "2026-12-14T15:29:28Z",
+      "title": "漫画坞 3.35 · 15 Dec 2026",
+      "identifier": "漫画坞-release-v3.35",
+      "caption": "漫画坞 3.35 is available.",
+      "date": "2026-12-15T11:58:47Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.12"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.35"
     }
   ]
 }
