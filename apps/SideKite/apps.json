@@ -16,11 +16,11 @@
       "tintColor": "#1090F0",
       "versions": [
         {
-          "version": "2.2.7",
-          "date": "2026-12-18T13:35:49Z",
+          "version": "2.2.8",
+          "date": "2026-12-18T22:51:27Z",
           "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.7/SideKite_2.2.7.ipa",
-          "size": 61455090,
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
+          "size": 61747465,
           "minOSVersion": "17.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.zhosix.sidekite",
-      "title": "SideKite 2.2.7 · 18 Dec 2026",
-      "identifier": "SideKite-release-v2.2.7",
-      "caption": "SideKite 2.2.7 is available.",
-      "date": "2026-12-18T13:35:49Z",
+      "title": "SideKite 2.2.8 · 18 Dec 2026",
+      "identifier": "SideKite-release-v2.2.8",
+      "caption": "SideKite 2.2.8 is available.",
+      "date": "2026-12-18T22:51:27Z",
       "tintColor": "#1090F0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/SideKite/images/news.png",
       "notify": true,
-      "url": "https://github.com/zhosix/sidekite/releases/tag/v2.2.7"
+      "url": "https://github.com/zhosix/sidekite/releases/tag/v2.2.8"
     }
   ]
 }
