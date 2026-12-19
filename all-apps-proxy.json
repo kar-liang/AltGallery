@@ -751,11 +751,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.35",
-          "date": "2026-12-15T11:58:47Z",
-          "localizedDescription": "## 3.35 (build 171)\n\n- **详情页按进度定位章节**：听过一半但没在播的书进详情，章节页直接定位并高亮上次听到的那章，按钮显示「上次听到」；已听完的书默认落信息页（此前定位只对正在播的书生效，1969 章要自己找）\n- 切换 ABS 账号时先清旧书库再上新账号快照，不再闪一下旧账号的书\n- 简介段落清洗补全：`<p>` 段落转双换行，不再粘成一行\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.35 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.35/MangaDock.ipa",
-          "size": 33301793,
+          "version": "3.38",
+          "date": "2026-12-19T06:02:41Z",
+          "localizedDescription": "## 3.38 (build 174)\n\n- **备份恢复三处小修**：加密备份在恢复列表里不再显示假的「服务器 0 个 · 书架 0 本」，改为「已加密（输入密码后显示内容）」；输密码后等密码页收起再弹确认/错误提示，避免提示被收起动画吞掉导致点了没反应；恢复后服务器在线状态的熔断一并重置，恢复出的凭据能立刻重新探测\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.38 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.38/MangaDock.ipa",
+          "size": 33400645,
           "minOSVersion": "18.0"
         }
       ]
@@ -800,6 +800,17 @@
     }
   ],
   "news": [
+    {
+      "appID": "com.karliang.mangadock",
+      "title": "漫画坞 3.38 · 19 Dec 2026",
+      "identifier": "漫画坞-release-v3.38",
+      "caption": "漫画坞 3.38 is available.",
+      "date": "2026-12-19T06:02:41Z",
+      "tintColor": "#F0E0D0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.38"
+    },
     {
       "appID": "com.zhosix.sidekite",
       "title": "SideKite 2.2.8 · 18 Dec 2026",
@@ -909,17 +920,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Lite/images/news.png",
       "notify": true,
       "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.6.26-128"
-    },
-    {
-      "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.35 · 15 Dec 2026",
-      "identifier": "漫画坞-release-v3.35",
-      "caption": "漫画坞 3.35 is available.",
-      "date": "2026-12-15T11:58:47Z",
-      "tintColor": "#F0E0D0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.35"
     },
     {
       "appID": "com.zephyr.breeze",
