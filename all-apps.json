@@ -742,6 +742,25 @@
       ]
     },
     {
+      "name": "图标猎手",
+      "bundleIdentifier": "com.karliang.iconhunter",
+      "developerName": "kar-liang",
+      "subtitle": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
+      "localizedDescription": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
+      "iconURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/icon.png",
+      "tintColor": "#0A48BB",
+      "versions": [
+        {
+          "version": "1.2.4-10",
+          "date": "2026-12-20T12:07:56Z",
+          "localizedDescription": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
+          "downloadURL": "https://github.com/kar-liang/IconHunter/releases/download/v1.2.4-10/IconHunter-v1.2.4-10.ipa",
+          "size": 479370,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "漫画坞",
       "bundleIdentifier": "com.karliang.mangadock",
       "developerName": "kar-liang",
@@ -800,6 +819,17 @@
     }
   ],
   "news": [
+    {
+      "appID": "com.karliang.iconhunter",
+      "title": "图标猎手 1.2.4-10 · 20 Dec 2026",
+      "identifier": "图标猎手-release-v1.2.4-10",
+      "caption": "图标猎手 1.2.4-10 is available.",
+      "date": "2026-12-20T12:07:56Z",
+      "tintColor": "#0A48BB",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/IconHunter/releases/tag/v1.2.4-10"
+    },
     {
       "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
       "title": "Pixiv-SwiftUI 0.17.0 · 20 Dec 2026",
