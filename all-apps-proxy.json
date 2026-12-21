@@ -742,20 +742,20 @@
       ]
     },
     {
-      "name": "图标猎手",
+      "name": "图标册",
       "bundleIdentifier": "com.karliang.iconhunter",
       "developerName": "kar-liang",
-      "subtitle": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
-      "localizedDescription": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
+      "subtitle": "图标册：搜索 App Store 应用、获取高清图标原图与近 12 个月历代图标的 iOS App（SwiftUI + 液态玻璃）",
+      "localizedDescription": "图标册：搜索 App Store 应用、获取高清图标原图与近 12 个月历代图标的 iOS App（SwiftUI + 液态玻璃）",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/icon.png",
-      "tintColor": "#0A48BB",
+      "tintColor": "#FF715F",
       "versions": [
         {
-          "version": "1.2.4-10",
-          "date": "2026-12-20T12:07:56Z",
-          "localizedDescription": "图标猎手：搜索 App Store 应用、获取高清图标原图的 iOS App（SwiftUI + 液态玻璃）",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/IconHunter/releases/download/v1.2.4-10/IconHunter-v1.2.4-10.ipa",
-          "size": 479370,
+          "version": "1.3.0-13",
+          "date": "2026-12-20T23:37:06Z",
+          "localizedDescription": "图标册：搜索 App Store 应用、获取高清图标原图与近 12 个月历代图标的 iOS App（SwiftUI + 液态玻璃）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/IconHunter/releases/download/v1.3.0-13/IconHunter-v1.3.0-13.ipa",
+          "size": 1376957,
           "minOSVersion": "26.0"
         }
       ]
@@ -820,6 +820,17 @@
   ],
   "news": [
     {
+      "appID": "com.karliang.iconhunter",
+      "title": "图标册 1.3.0-13 · 20 Dec 2026",
+      "identifier": "图标册-release-v1.3.0-13",
+      "caption": "图标册 1.3.0-13 is available.",
+      "date": "2026-12-20T23:37:06Z",
+      "tintColor": "#FF715F",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/IconHunter/releases/tag/v1.3.0-13"
+    },
+    {
       "appID": "com.huami.facet",
       "title": "Facet 0.2.6 · 20 Dec 2026",
       "identifier": "Facet-release-v0.2.6",
@@ -840,17 +851,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80"
-    },
-    {
-      "appID": "com.karliang.iconhunter",
-      "title": "图标猎手 1.2.4-10 · 20 Dec 2026",
-      "identifier": "图标猎手-release-v1.2.4-10",
-      "caption": "图标猎手 1.2.4-10 is available.",
-      "date": "2026-12-20T12:07:56Z",
-      "tintColor": "#0A48BB",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kar-liang/IconHunter/releases/tag/v1.2.4-10"
     },
     {
       "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
