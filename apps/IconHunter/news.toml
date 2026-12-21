@@ -1,5 +1,5 @@
 # render_news.py config: python3 tools/render_news.py --out apps/IconHunter
-name = "图标猎手"
+name = "图标册"
 tagline = "获取 App 高清图标原图"
 
 [colors]
