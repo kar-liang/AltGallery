@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.38",
-          "date": "2026-12-19T06:02:41Z",
-          "localizedDescription": "## 3.38 (build 174)\n\n- **备份恢复三处小修**：加密备份在恢复列表里不再显示假的「服务器 0 个 · 书架 0 本」，改为「已加密（输入密码后显示内容）」；输密码后等密码页收起再弹确认/错误提示，避免提示被收起动画吞掉导致点了没反应；恢复后服务器在线状态的熔断一并重置，恢复出的凭据能立刻重新探测\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.38 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.38/MangaDock.ipa",
-          "size": 33400645,
+          "version": "3.40",
+          "date": "2026-12-21T10:58:09Z",
+          "localizedDescription": "## 3.40 (build 176)\n\n- **详情页「信息/章节」整段可点**：未选中那段背景透明、只有文字能点，点空白没反应；补上整块命中形状，半边胶囊任意位置都能切换\n- **点有声书服务器直接跳听书页**：资源库里点听书服务器卡改为切当前并跳到听书 Tab（此前只弹一句提示）；新添加听书服务器保存后也直接跳。听书标签在设置里被关掉时不跳，弹提示说明去哪打开；长按菜单「设为当前」仍只切换不跳\n- **同类空白点不动一并修**：书架封面格、在线漫画格、听书继续收听卡与书单格、资源库服务器卡与本地文件卡、首次启动的服务器类型卡、端口快捷胶囊都补上整块命中形状，点标题旁和行间空白也能进（视觉无变化）\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.40 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.40/MangaDock.ipa",
+          "size": 33408652,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.38 · 19 Dec 2026",
-      "identifier": "漫画坞-release-v3.38",
-      "caption": "漫画坞 3.38 is available.",
-      "date": "2026-12-19T06:02:41Z",
+      "title": "漫画坞 3.40 · 21 Dec 2026",
+      "identifier": "漫画坞-release-v3.40",
+      "caption": "漫画坞 3.40 is available.",
+      "date": "2026-12-21T10:58:09Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.38"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.40"
     }
   ]
 }
