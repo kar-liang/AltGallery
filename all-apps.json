@@ -751,11 +751,11 @@
       "tintColor": "#FF715F",
       "versions": [
         {
-          "version": "1.3.3-16",
-          "date": "2026-12-21T10:49:08Z",
+          "version": "1.3.4-17",
+          "date": "2026-12-21T23:54:59Z",
           "localizedDescription": "图标册：搜索 App Store 应用、获取高清图标原图与近 12 个月历代图标的 iOS App（SwiftUI + 液态玻璃）",
-          "downloadURL": "https://github.com/kar-liang/IconHunter/releases/download/v1.3.3-16/IconHunter-v1.3.3-16.ipa",
-          "size": 1383616,
+          "downloadURL": "https://github.com/kar-liang/IconHunter/releases/download/v1.3.4-17/IconHunter-v1.3.4-17.ipa",
+          "size": 1383950,
           "minOSVersion": "26.0"
         }
       ]
@@ -820,6 +820,17 @@
   ],
   "news": [
     {
+      "appID": "com.karliang.iconhunter",
+      "title": "图标册 1.3.4-17 · 21 Dec 2026",
+      "identifier": "图标册-release-v1.3.4-17",
+      "caption": "图标册 1.3.4-17 is available.",
+      "date": "2026-12-21T23:54:59Z",
+      "tintColor": "#FF715F",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/IconHunter/releases/tag/v1.3.4-17"
+    },
+    {
       "appID": "com.hghubx.app",
       "title": "HGhub 3.9.2 · 21 Dec 2026",
       "identifier": "HGhub-release-v3.9.2",
@@ -851,17 +862,6 @@
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
       "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.40"
-    },
-    {
-      "appID": "com.karliang.iconhunter",
-      "title": "图标册 1.3.3-16 · 21 Dec 2026",
-      "identifier": "图标册-release-v1.3.3-16",
-      "caption": "图标册 1.3.3-16 is available.",
-      "date": "2026-12-21T10:49:08Z",
-      "tintColor": "#FF715F",
-      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/IconHunter/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kar-liang/IconHunter/releases/tag/v1.3.3-16"
     },
     {
       "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
