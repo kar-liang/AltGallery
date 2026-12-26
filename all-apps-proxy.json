@@ -110,7 +110,7 @@
           "version": "5.3.1",
           "buildVersion": "261226",
           "date": "2026-12-26T12:26:21Z",
-          "localizedDescription": "### 播放与控制\r\n- **音量增益最高 200%**：播放器新增软件音量放大支持，手势上滑突破 100% 时带有阻尼停顿与触觉反馈，音量指示条以高亮色区分增益区间；在移动端、桌面端及 TV 端播放器设置中同步加入实时音量调节，按下系统音量减键时自动平滑退出增益。\r\n- **播放器架构与稳定性优化**：解耦播放核心、控制浮层、弹幕、片头片尾跳过、一起看与画面增强模块，减少跨功能状态互相干扰；TV 端播放器默认采用沉浸式全屏并精简冗余控件重建。\r\n\r\n### 番剧详情与首页\r\n- **详情页动态氛围主题**：番剧详情页与换源面板支持根据封面或剧照自动提取配色，生成局部动态主题色，并延迟至页面入场后取色与缓存，兼顾沉浸感与流畅度。\r\n- **跨端详情页统一重构**：统一移动端、桌面端与 TV 端的详情页信息结构，补全分集剧照预览、列表/网格视图切换、正序/倒序排序、单集观看进度展示，以及角色与制作人员详情弹窗；桌面宽屏端采用三栏布局，将海报、资料与分集固定在两侧，中间专注浏览评论、角色、制作人员与相关推荐。\r\n- **首页布局与自定义选项**：优化宽屏与横屏下的首页轮播横幅比例，避免遮挡下方内容；修复排行榜卡片在部分中文字体下可能出现的标题截断或溢出问题；移动端应用设置新增「显示里世界按钮」开关（默认关闭）。\r\n\r\n### 性能、网络与平台兼容\r\n- **启动速度与转场流畅度提升**：并行化应用冷启动流程、延迟加载非首屏缓存、自定义大字体改为后台线程读取与校验，并按当前亮暗模式按需构建主题；首页启动时跳过未过期的缓存板块重复刷新；移动端详情页改用轻量裁剪展开过渡，移除全屏截图缩放以降低转场掉帧。\r\n- **iOS 局域网权限适配**：补全 iOS 局域网权限声明与首次触发后自动重试机制，修复首次使用 DLNA 投屏或扫码登录 TV 端时因系统权限弹窗导致连接失败的问题。\r\n- **Android 网络安全增强**：默认禁止 Android 网络安全配置中的明文 HTTP 流量，提升整体通信安全性。\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226",
+          "localizedDescription": "- 新增最高 200% 软件音量增益，音量条高亮区分增益区间；移动端、桌面端和 TV 端播放器设置同步提供实时音量调节，按下系统音量减键时自动退出增益。\r\n- 修复 iOS 首次使用 DLNA 投屏或扫码登录 TV 端时因本地网络权限弹窗导致连接失败的问题。\r\n- 统一手机、桌面与 TV 端番剧详情页。新增「制作人员」列表、详情页内选集（支持剧照网格/列表切换、正倒序排序与单集进度）、随封面/剧照变化的动态氛围主题色，以及桌面宽屏三栏布局。\r\n- 详情页播放按钮同步显示当前集观看进度与时间；桌面宽屏和 TV 端的追番弹窗改为居中对话框；角色、制作人员、评价和相关动画加载失败时均可直接重试。\r\n- 优化宽屏和横屏下的首页轮播尺寸，避免遮挡下方内容。修复排行榜卡片在部分中文字体下标题溢出的问题。\r\n- 移动端应用设置新增「显示里世界按钮」开关，默认关闭。\r\n- 首页改为全屏剧照背景与顶部信息展台，移动焦点时实时切换当前番剧的背景与简介。\r\n- 详情页补齐首屏以下的分集横排、角色、制作人员、评价与相关推荐分区，支持在弹窗中查看完整资料，并适配系统「减少动画」设置。\r\n- 重做详情页与播放页共用的换源面板。移动端改为按结果数量自适应收起的底部抽屉，桌面与 TV 端采用宽屏分栏布局；展示当前集标题、来源筛选、搜索别名与合并线路，并延续详情页动态主题色。\r\n- 优化多源并发请求调度\r\n- 优化冷启动与界面性能\r\n- 优化移动端详情页转场，改为轻量裁剪展开过渡，移除全屏截图缩放以减少掉帧。\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226",
           "downloadURL": "https://gh-proxy.com/https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
           "size": 22595812,
           "minOSVersion": "13.0"
@@ -294,11 +294,11 @@
       "tintColor": "#60C0F0",
       "versions": [
         {
-          "version": "3.9.3",
-          "date": "2026-12-23T01:06:10Z",
-          "localizedDescription": "# HGhubX v3.9.3\n\n标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。\n\n## 新增与优化\n1. **在选集面板换季（#730）**：打开「选集」，横向滑动季列表即可切换。各季分别记录观看进度。末集播完后，如果能确定紧接着的下一季，会出现「播放下一季」按钮，由你决定是否继续。\n2. **手动关联续作（#730）**：优先按视频源提供的系列编号识别。同名剧或没有明确季号的作品，可点选集面板的链条图标，在「管理关联」里搜索同一来源的作品，确认或解除关联。关联只保存在本机。\n3. **分集标题（#728）**：切集时，播放页和系统媒体控件跟随当前分集更新标题。视频源没有提供有效集名时保留作品名。\n4. **专题筛选与作者排序（#725、#726）**：专题详情可按连载、完结筛选；视频源提供排序选项时，在列表上方切换。作者主页不再同时显示两套排序菜单。\n\n## 修复\n1. **iOS 深色模式（#729）**：修复切换视频源时当前源名称与选中背景混在一起，以及深色背景上状态栏时间和图标看不清的问题。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm，macOS 请按 Apple 芯片或 Intel 芯片选择 dmg。\n- Android 请按设备架构选择签名 APK（`versionCode=3009003`），同签名覆盖升级可保留本机数据。iOS 的 IPA、HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.9.3` 安装包。选季范围取决于当前视频源提供的系列信息及搜索结果。\n\n## 致谢\n- 感谢 @makisekurisu-jp 改进作者主页排序和专题详情筛选。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-          "size": 8208212,
+          "version": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "localizedDescription": "# HGhubX v3.10.0\n\n本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.0`）。\n\n## 新增与优化\n1. **全新影院曜石视觉与液态玻璃界面（#739、#740、#741、#743、#746）**：重塑经典风格配色、海报卡片比例、详情背景与自适应选集；Android 默认采用经典视觉，移动端底栏支持晶透液态玻璃质感与向下滚动自动折叠收纳，桌面端同步优化侧栏与播放控件层次。\n2. **分类页跨频道焦点轮播与去重整理（#743、#757）**：分类页顶部新增立体卡片轮播，按多频道轮询混排焦点推荐；自动去除快捷入口与频道列表中的重复分类项。\n3. **「我的」页继续观看横栏与设置聚类重组（#741、#745）**：在「我的」页新增横向滑动「继续观看」卡片栏；将「设置」页入口移入个人页并按功能分组展示，常见操作一步直达。\n4. **视频源站点图标缓存与快切默认分组（#747、#749）**：自动缓存并展示视频源站点图标，辨识更直观；打开「切换视频源」时默认定位到当前使用源所在分组并自动居中，无需每次从「全部」重新翻找。\n5. **跨平台定时关闭（#744）**：在「设置 → 播放」与播放页「更多」菜单新增定时关闭，支持「播完当前集」、15～90 分钟预设、1～480 分钟自定义与运行中延长 15 分钟，到点自动暂停播放。\n6. **最高 5× 倍速与固定倍速记忆（#737）**：倍速上限扩展至 5×，支持跨集、跨片记住固定播放倍速。\n7. **直播 HTTP-FLV 流式播放支持（#758）**：支持声明直播 FLV 能力的视频源直接流式播放，覆盖常见视频与音频编码，无整包缓冲超时问题。\n8. **跟随系统粗体文字（#738）**：支持在界面中响应系统粗体文字偏好。\n9. **启动、切页与后台缓存性能优化（#751、#753、#754、#755）**：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。\n\n## 修复\n1. **移动端横向滑动与底栏边界手势（#748、#752、#756）**：修复「继续观看」横栏与多源聚合搜索结果横滑时误触切换标签页或底层列表的问题；修复移动端底栏左右拖出屏幕边界的问题，恢复设置页玻璃质感与页面切换动效。\n2. **不支持 HEVC 设备的播放选流回退（#750）**：选择高画质流前先探测当前设备解码能力，避免不支持 HEVC 的设备直接选入黑屏流。\n3. **播放 Cookie 作用域隔离（#742）**：将视频源返回的媒体 Cookie 严格限定在对应媒体会话内，避免跨会话串用。\n4. **纯文本分集标题与图文详情调用（#734、#736）**：兼容非纯数字的分集标题展示并更新对应标签文案；修复部分图文源打开详情时未调用图文接口的问题。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（支持覆盖升级保留数据）与便携包 `HGhubX_3.10.0_x64_portable.zip`；Linux 按发行版选择 `HGhubX_3.10.0_amd64.deb` 或 `HGhubX_3.10.0_x86_64.rpm`。\n- macOS 按芯片架构选择 `HGhubX_3.10.0_arm64.dmg`（Apple 芯片）或 `HGhubX_3.10.0_x86_64.dmg`（Intel 芯片）。\n- Android 按处理器架构选择签名 APK（`versionCode=3010000`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 IPA 与 HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.10.0` 安装包，不与标准版混装。\n\n## 致谢\n- 感谢代码贡献者 @makisekurisu-jp 贡献纯文本分集标题兼容与图文详情接口修复（#734、#736）。\n\n## 验证\n- 主干代码已通过 [CI #51966197061](https://github.com/zxsos/HGhubX/actions/runs/51966197061)、[TV CI #51966197052](https://github.com/zxsos/HGhubX/actions/runs/51966197052) 与 [Publish i18n Packs #51966197042](https://github.com/zxsos/HGhubX/actions/runs/51966197042)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算与 Apple 工作流核验；各平台正式安装包体积控制与签名构建由 `v3.10.0` Release workflow 执行。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
           "minOSVersion": "15.0"
         }
       ]
@@ -497,11 +497,11 @@
       "tintColor": "#D0E0E0",
       "versions": [
         {
-          "version": "0.2.0",
-          "date": "2026-12-25T04:51:23Z",
-          "localizedDescription": "The app now does what Orca's own mobile client does, and it has layouts for iPhone Duo.\n\n### Added\n\n- iPhone Duo, unfolded: a page opens beside its list. Drag the line between them to any width, or put the list away to read on the whole screen. Both sides lay out again as the line moves.\n- iPhone Duo: drag a tab out of the strip to open two sessions side by side.\n- iPhone Duo, half open like a laptop: the lower half is kept for typing, the composer sits on the keyboard and the bars hide while you type.\n- A screen orientation lock of the app's own, in the session menu.\n- Chat: switch to another agent with the next message, move a conversation between a terminal and a chat, and hand a past session to another agent or resume it.\n- Chat: pick permissions, plan and goal modes, skills and Orca's commands from the composer. Requests, the queue and errors dock above it; queued messages fold into a pill and drag into order.\n- Chat: a menu on each message, rewinding files, and a sent message that stays at the top while its reply comes in. A very long message shows only its start.\n- Chat: answers draw pages, pictures, diagrams, callouts, folded sections and tables with pictures in their cells. Steps read as sentences and open in sheets, and a turn lists what it changed.\n- Chat: usage limits, sign-in, retries, turn outcomes and CI results in the transcript, and cards for bots, automations and connectors that can be answered in place.\n- Chat: Translate for selected text, on a full-screen page. Quote is back.\n- Chat: uploads show how far they have come, tall screenshots are cut into readable pieces, and photos are picked in one tap.\n- Chat: write to agents in terminals, change a terminal agent's model and effort, answer workers and paired servers from the coordinator, and mention bots from the @ list.\n- Dictation on the phone or through the computer, with a meter, retry and hold to talk. It carries on in a pill when its chat or terminal is left.\n- Bots: lists with their chats and what needs you, group chats with members' turns live, items to answer, move, snooze and comment on, and a bot's soul, memory, skills and tools.\n- Bots: connect Slack, Linear, GitHub, Google, Composio and webhooks, start from templates, share a bot by link, and chat with agents teammates shared.\n- Automations: search the list, filter runs and edit one in a sheet.\n- Computers: update Orca and agent CLIs from the phone, with the release notes first or overnight. Relay preferences per computer, a Hosts settings page, and the servers behind a computer with their workspaces, chats, bots, agents and tasks.\n- Workspaces: add a project from the phone, choose the repositories of a multi-repo workspace, act on a workspace from its row, and order the list by each family's latest activity or flat.\n- MCP servers: add, share, sign in to and move a computer's servers.\n- Source control: resolve conflicts file by file, read branch and commit diffs, force push after a rebase, search branches, and hand a failed commit to an agent.\n- Review: leave notes on diff lines and send them to an agent, mark files viewed, see pull request threads in the diff, with lines coloured by syntax.\n- Pull requests: create one from the phone, GitLab merge requests, check errors and logs in place, comment threads on their own page, and merging a stacked pull request with those below it.\n- Tasks: three tabs for what's yours and every source, comment, close, merge and start a workspace from an item's page, with every project field shown.\n- Terminal: a key toolbar with shortcuts and history, quick commands, typing prediction, two terminals side by side or stacked, links that open on a tap, and JetBrains Mono, Fira Code and Geist Mono.\n- Files: edit, create, upload and search a workspace's files. Unsaved notes are kept, and leaving asks about them.\n- Home: an activity inbox, published artifacts, Feed led by what needs you, bots as a strip of faces, and three tabs of your choosing in the bar with the rest under More.\n- Agents: group, filter and page the list, and mark rows read or clear them.\n- Pairing: confirm a link before pairing, scan or paste one, and finish a pairing the app was closed in the middle of.\n- Notifications: live alerts, dismissals that follow the desktop, and taps that open the right page.\n- Accounts: sign in from the phone, live usage for every login, and switching profiles from a chat.\n- Settings: regrouped pages, a daily check for a new release, eight more languages, and the build's commit in About. The app reopens where it was left and follows the phone's text size.\n- Diagnostics: crash and connection reports are kept on the phone to copy and share.\n- Offline: the last items, tasks, automations, changes and stats show until the computer answers.\n- The official app's `orca://` page links open here.\n\n### Changed\n\n- A new chat starts with the model picked last, not Claude Sonnet.\n- A workspace that is done and read shows no dot.\n- Texts use the official app's current words.\n- The IPA ships without debug symbols and without the math fonts formulas never use.\n\n### Fixed\n\n- The Live Activity showed the message you sent, not the agent's latest words, and its light sat off centre.\n- The chat jumped when older messages loaded above or a queued message went out, and flickered when pulled past its end.\n- The app froze and was closed when the keyboard opened with messages queued.\n- The context ring stood still through a turn and after compaction.\n- A downloaded file was fetched again each time it was shared.\n- Bold or italic text beside a line break lost its emphasis.\n- A removed computer's keys stayed in the Keychain.\n- A tab's label sat off centre after the strip changed width.\n\n\n---\n\n## What's Changed\n* feat(host): add per-host relay preferences and improve compact layouts by @AS9929 in https://github.com/huami1314/orca-ios/pull/8\n* feat(bots): add group chat for paired desktops by @RicardioMu in https://github.com/huami1314/orca-ios/pull/7\n\n## New Contributors\n* @AS9929 made their first contribution in https://github.com/huami1314/orca-ios/pull/8\n* @RicardioMu made their first contribution in https://github.com/huami1314/orca-ios/pull/7\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.10...v0.2.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.0/Orca-iOS-v0.2.0-unsigned.ipa",
-          "size": 20685408,
+          "version": "0.2.1",
+          "date": "2026-12-26T16:23:01Z",
+          "localizedDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "size": 20966216,
           "minOSVersion": "26.0"
         }
       ]
@@ -839,6 +839,28 @@
   ],
   "news": [
     {
+      "appID": "com.hghubx.app",
+      "title": "HGhub 3.10.0 · 26 Dec 2026",
+      "identifier": "HGhub-release-v3.10.0",
+      "caption": "HGhub 3.10.0 is available.",
+      "date": "2026-12-26T16:25:26Z",
+      "tintColor": "#60C0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.10.0"
+    },
+    {
+      "appID": "com.thm.orcaios",
+      "title": "Orca iOS 0.2.1 · 26 Dec 2026",
+      "identifier": "Orca iOS-release-v0.2.1",
+      "caption": "Orca iOS 0.2.1 is available.",
+      "date": "2026-12-26T16:23:01Z",
+      "tintColor": "#D0E0E0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/OrcaiOS/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.2.1"
+    },
+    {
       "appID": "ani.baka",
       "title": "AniBaka 5.3.1 · 26 Dec 2026",
       "identifier": "AniBaka-release-5.3.1+261226",
@@ -894,17 +916,6 @@
       "url": "https://github.com/kar-liang/XMGO/releases/tag/v0.6.28-131"
     },
     {
-      "appID": "com.thm.orcaios",
-      "title": "Orca iOS 0.2.0 · 25 Dec 2026",
-      "identifier": "Orca iOS-release-v0.2.0",
-      "caption": "Orca iOS 0.2.0 is available.",
-      "date": "2026-12-25T04:51:23Z",
-      "tintColor": "#D0E0E0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/OrcaiOS/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.2.0"
-    },
-    {
       "appID": "org.zhaohe.MiniWatts",
       "title": "MiniWatts 1.8.0 · 25 Dec 2026",
       "identifier": "MiniWatts-release-v1.8.0",
@@ -925,17 +936,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
       "notify": true,
       "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhub 3.9.3 · 23 Dec 2026",
-      "identifier": "HGhub-release-v3.9.3",
-      "caption": "HGhub 3.9.3 is available.",
-      "date": "2026-12-23T01:06:10Z",
-      "tintColor": "#60C0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/HGhub/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.3"
     },
     {
       "appID": "nsk-1695.v-team.cn",
