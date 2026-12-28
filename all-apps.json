@@ -134,7 +134,7 @@
         {
           "version": "2.8.2",
           "date": "2026-12-27T14:50:43Z",
-          "localizedDescription": "## 更新内容\r\n\r\n# 2.8.2 更新\r\n\r\n## 优化\r\n\r\n- 使用WebSocket管理在线状态，播放器相关事件和心跳不在发送大量请求\r\n- 社区在线数据在登录状态变化时重建数据订阅\r\n\r\n## 修复\r\n\r\n- 修复观看下载的缓存视频资源时剧集观看状态更新异常问题 #135\r\n\r\n## 优化\r\n\r\n- 优化部分ui细节\r\n\r\n## 通知\r\n\r\n- 无法获取弹幕是因为本月(12.25)起弹幕api额度耗尽，下个月恢复。后端已新增缓存服务减缓额度消耗避免再次出现无法获取弹幕的情况。\r\n- 现在不在允许同一平台同时登录一个账号，例如一台android设备登陆了账号a另一台android设置再登录账号a原来的设备账号就会下线但是ios设备登录的账号a不受影响\r\n\r\n---\r\n\r\n## 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "localizedDescription": "## 更新内容\r\n\r\n# 2.8.2 更新\r\n\r\n## 优化\r\n\r\n- 使用WebSocket管理在线状态，播放器相关事件和心跳不在发送大量请求\r\n- 社区在线数据在登录状态变化时重建数据订阅\r\n\r\n## 修复\r\n\r\n- 修复观看下载的缓存视频资源时剧集观看状态更新异常问题 #135\r\n\r\n## 优化\r\n\r\n- 优化部分ui细节\r\n\r\n## 通知\r\n\r\n- 无法获取弹幕是因为本月(12.25)起弹幕api额度耗尽，下个月恢复。后端已新增缓存服务减缓额度消耗避免再次出现无法获取弹幕的情况。\r\n- 现在不在允许同一平台同时登录一个账号，例如一台android设备登陆了账号a另一台android设备再登录账号a原来设备的账号就会下线但ios设备登录的账号a不受影响\r\n\r\n---\r\n\r\n## 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
           "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
           "size": 40144782,
           "minOSVersion": "13.0"
@@ -313,11 +313,11 @@
       "tintColor": "#A080E0",
       "versions": [
         {
-          "version": "3.5",
-          "date": "2026-12-27T05:00:57Z",
-          "localizedDescription": "## What's new?\n\n3.5 gets built-in JIT working on iOS 27, starts Ren'Py games, and adds an experimental Android 17 you can download inside Husk. The Library also gets folders and hidden apps, and a lot of crashes and memory problems are fixed.\n\n### Built-in JIT on iOS 27\n- Husk's built-in JIT works on iOS 27, without a second app\n- Husk keeps the JIT provider you picked when it starts Java apps\n\n### Android 17 (experimental)\n- A full Android 17, running on the Kernarium runtime. Download its disk image in Settings -> Android 17\n- The older emulated Android is still there\n- Husk is a bigger download because the Android 17 runtime comes with it. The disk image is separate, so you only download that if you want it\n\n### More Android apps\n- Ren'Py games start\n- Unity 6 games get past a crash at launch\n- Large APKs are no longer mapped into memory as one file\n- Apps can see the other APKs you've installed in Husk\n- Ports such as GTA V get shorter Android data paths, for games that reject long ones\n- Web apps load from the address Android gives them, and web pages inside apps show and scroll properly\n- The Enter key reaches SDL games\n\n### Library and home\n- Put apps in folders, hide apps and folders, and lock hidden apps behind Face ID\n- Husk opens on its original tabs. A SpringBoard-style home screen is optional, in Settings -> Appearance\n\n### Less \"out of memory\"\n- The older emulated Android is sized to the memory your device can actually give it\n- Large Java apps use less memory while loading\n\n### Also\n- New per-app switch that waits for each frame to be shown before the next is drawn\n- Clearer messages when an app can't start without JIT\n- More stability fixes\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev",
-          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
-          "size": 316417852,
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
           "minOSVersion": "15.5"
         }
       ]
@@ -789,11 +789,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.43",
-          "date": "2026-12-27T08:29:00Z",
-          "localizedDescription": "## 3.43 (build 179)\n\n- **图源宿主补齐 net 接口**：新增 get_status_code / set_body / get_url / get_header 与 env.sleep，漫小肆韓漫这类源此前调用未实现接口直接失败，现在可以正常跑\n- **图源请求诊断**：net.send 日志带上状态码、跳转后最终地址与小响应内容预览；源没设 Accept 时补浏览器式默认值，减少被站点拦截页挡下的概率\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.43 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.43/MangaDock.ipa",
-          "size": 34504301,
+          "version": "3.46",
+          "date": "2026-12-28T02:45:25Z",
+          "localizedDescription": "## 3.46 (build 182)\n\n- 首次引导加「图源漫画」入口：不配服务器也能跳过引导直接用图源，之后冷启动不再卡引导页。\n- 图源封面加载失败时按标题去 Bangumi 找封面兜底（结果缓存本地）。\n- 图源漫画详情页接入 WebDAV 同一套 Bangumi 元数据：评分/简介/标签卡片、角色列表、自动匹配与手动关联/更换。\n- 图源并入资源库：取消独立图源 Tab，资源库新增「图源」分区（源卡片+添加卡，右上角 ＋ 也可添加），长按删除。\n- 添加图源页加语言筛选芯片（全部/中文/英文/日文/韩文/多语言，带计数），默认只显示中文源，选择持久化。\n- 图源阅读页重构（对标 Aidoku 功能，干净房间自研）：条漫纵向/分页左到右/分页右到左三模式按漫画记忆，分页点按分区翻页、双指缩放/双击放大、底栏页码滑杆跳页、预加载后续 3 页、章末点按进下一章。\n- 图源图片缓存改全局内存+磁盘两级（上限 300MB 自动淘汰最旧），退出重进、冷启动封面和已读页图都在。\n- 详情+章节列表、章节页列表、浏览/搜索结果加磁盘缓存：详情先显缓存后台刷新，页列表 24 小时、浏览 10 分钟内秒开，下拉刷新强制现拉，刷新失败退回旧缓存。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.46 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.46/MangaDock.ipa",
+          "size": 34632729,
           "minOSVersion": "18.0"
         }
       ]
@@ -839,6 +839,28 @@
   ],
   "news": [
     {
+      "appID": "com.karliang.mangadock",
+      "title": "漫画坞 3.46 · 28 Dec 2026",
+      "identifier": "漫画坞-release-v3.46",
+      "caption": "漫画坞 3.46 is available.",
+      "date": "2026-12-28T02:45:25Z",
+      "tintColor": "#F0E0D0",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.46"
+    },
+    {
+      "appID": "com.husk.app",
+      "title": "Husk 3.5.1 · 27 Dec 2026",
+      "identifier": "Husk-release-3.5.1",
+      "caption": "Husk 3.5.1 is available.",
+      "date": "2026-12-27T22:20:24Z",
+      "tintColor": "#A080E0",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Husk/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Leviidev/Husk/releases/tag/3.5.1"
+    },
+    {
       "appID": "nsk-1695.v-team.cn",
       "title": "cilicili 2.3.1 · 27 Dec 2026",
       "identifier": "cilicili-release-v2.3.1",
@@ -881,28 +903,6 @@
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/PiliPlus/images/news.png",
       "notify": true,
       "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2"
-    },
-    {
-      "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.43 · 27 Dec 2026",
-      "identifier": "漫画坞-release-v3.43",
-      "caption": "漫画坞 3.43 is available.",
-      "date": "2026-12-27T08:29:00Z",
-      "tintColor": "#F0E0D0",
-      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.43"
-    },
-    {
-      "appID": "com.husk.app",
-      "title": "Husk 3.5 · 27 Dec 2026",
-      "identifier": "Husk-release-3.5",
-      "caption": "Husk 3.5 is available.",
-      "date": "2026-12-27T05:00:57Z",
-      "tintColor": "#A080E0",
-      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Husk/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Leviidev/Husk/releases/tag/3.5"
     },
     {
       "appID": "com.hghubx.app",
