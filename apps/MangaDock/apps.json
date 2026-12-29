@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.51",
-          "date": "2026-12-28T23:56:19Z",
-          "localizedDescription": "## 3.51 (build 187)\n\n- MIWU 二期 P3（爱芮）：图源 basic 登录（设置页登录表单、密码进 Keychain、失效重登、登出清键）。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.51 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.51/MangaDock.ipa",
-          "size": 34674154,
+          "version": "3.59",
+          "date": "2026-12-29T13:04:34Z",
+          "localizedDescription": "## 3.59 (build 195)\n\n- CF 兜底：clearance 回灌仍被拦时改在已过验证的 WebView 内 fetch 原请求。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.59 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.59/MangaDock.ipa",
+          "size": 34737961,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.51 · 28 Dec 2026",
-      "identifier": "漫画坞-release-v3.51",
-      "caption": "漫画坞 3.51 is available.",
-      "date": "2026-12-28T23:56:19Z",
+      "title": "漫画坞 3.59 · 29 Dec 2026",
+      "identifier": "漫画坞-release-v3.59",
+      "caption": "漫画坞 3.59 is available.",
+      "date": "2026-12-29T13:04:34Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.51"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.59"
     }
   ]
 }
