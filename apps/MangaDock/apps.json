@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.61",
-          "date": "2026-12-29T16:34:33Z",
-          "localizedDescription": "## 3.61 (build 197)\n\n- 封面/图片请求带宿主 UA 与回灌 cookie；WebView fetch 串行化防分类并发干扰。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.61 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.61/MangaDock.ipa",
-          "size": 34741767,
+          "version": "3.64",
+          "date": "2026-12-30T03:27:08Z",
+          "localizedDescription": "## 3.64 (build 200)\n\n- 图片被拦时 WebView fetch 兜底；清除所有数据后自动退出防回写。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.64 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.64/MangaDock.ipa",
+          "size": 34747306,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.61 · 29 Dec 2026",
-      "identifier": "漫画坞-release-v3.61",
-      "caption": "漫画坞 3.61 is available.",
-      "date": "2026-12-29T16:34:33Z",
+      "title": "漫画坞 3.64 · 30 Dec 2026",
+      "identifier": "漫画坞-release-v3.64",
+      "caption": "漫画坞 3.64 is available.",
+      "date": "2026-12-30T03:27:08Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.61"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.64"
     }
   ]
 }
