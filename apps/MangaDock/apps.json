@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.76",
-          "date": "2026-12-31T02:43:29Z",
-          "localizedDescription": "## 3.76 (build 212)\n\n- 修复隐私空间图源漫画封面串图：封面改经图源加载，不再按标题去 Bangumi 兜底撞名。\n- 详情页匹配到 Bangumi 条目后，书架封面同步更新为 Bangumi 封面（含手动更换条目）。\n- 书架长按封面新增「使用 Bangumi 封面」，与自定义封面互补；匹配不上条目时弹手动关联。\n- 移除在线漫画（网址添加）功能：书架只保留图源漫画与 WebDAV 两个分区。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.76 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.76/MangaDock.ipa",
-          "size": 34691832,
+          "version": "3.79",
+          "date": "2026-12-31T11:43:42Z",
+          "localizedDescription": "## 3.79 (build 215)\n\n- 底栏返回时机再修：子页消失通知要等转场结束，改根页出现时立刻显示底栏，pop 回书架/资源库全程都在。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.79 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.79/MangaDock.ipa",
+          "size": 34656939,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.76 · 31 Dec 2026",
-      "identifier": "漫画坞-release-v3.76",
-      "caption": "漫画坞 3.76 is available.",
-      "date": "2026-12-31T02:43:29Z",
+      "title": "漫画坞 3.79 · 31 Dec 2026",
+      "identifier": "漫画坞-release-v3.79",
+      "caption": "漫画坞 3.79 is available.",
+      "date": "2026-12-31T11:43:42Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.76"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.79"
     }
   ]
 }

@@ -237,11 +237,11 @@
       "tintColor": "#F0E0E0",
       "versions": [
         {
-          "version": "0.4.9",
-          "date": "2026-12-31T03:08:20Z",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-          "size": 4244297,
+          "version": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
           "minOSVersion": "16.0"
         }
       ]
@@ -651,11 +651,11 @@
       "tintColor": "#00C060",
       "versions": [
         {
-          "version": "2.0.5",
-          "date": "2026-12-16T08:43:18Z",
-          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643,
+          "version": "2.0.6",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
           "minOSVersion": "16.0"
         }
       ]
@@ -789,11 +789,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.76",
-          "date": "2026-12-31T02:43:29Z",
-          "localizedDescription": "## 3.76 (build 212)\n\n- 修复隐私空间图源漫画封面串图：封面改经图源加载，不再按标题去 Bangumi 兜底撞名。\n- 详情页匹配到 Bangumi 条目后，书架封面同步更新为 Bangumi 封面（含手动更换条目）。\n- 书架长按封面新增「使用 Bangumi 封面」，与自定义封面互补；匹配不上条目时弹手动关联。\n- 移除在线漫画（网址添加）功能：书架只保留图源漫画与 WebDAV 两个分区。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.76 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.76/MangaDock.ipa",
-          "size": 34691832,
+          "version": "3.79",
+          "date": "2026-12-31T11:43:42Z",
+          "localizedDescription": "## 3.79 (build 215)\n\n- 底栏返回时机再修：子页消失通知要等转场结束，改根页出现时立刻显示底栏，pop 回书架/资源库全程都在。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.79 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://github.com/kar-liang/MangaDock/releases/download/v3.79/MangaDock.ipa",
+          "size": 34656939,
           "minOSVersion": "18.0"
         }
       ]
@@ -839,26 +839,37 @@
   ],
   "news": [
     {
-      "appID": "com.huami.facet",
-      "title": "Facet 0.4.9 · 31 Dec 2026",
-      "identifier": "Facet-release-v0.4.9",
-      "caption": "Facet 0.4.9 is available.",
-      "date": "2026-12-31T03:08:20Z",
-      "tintColor": "#F0E0E0",
-      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Facet/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.9"
-    },
-    {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.76 · 31 Dec 2026",
-      "identifier": "漫画坞-release-v3.76",
-      "caption": "漫画坞 3.76 is available.",
-      "date": "2026-12-31T02:43:29Z",
+      "title": "漫画坞 3.79 · 31 Dec 2026",
+      "identifier": "漫画坞-release-v3.79",
+      "caption": "漫画坞 3.79 is available.",
+      "date": "2026-12-31T11:43:42Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.76"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.79"
+    },
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.4.12 · 31 Dec 2026",
+      "identifier": "Facet-release-v0.4.12",
+      "caption": "Facet 0.4.12 is available.",
+      "date": "2026-12-31T08:22:32Z",
+      "tintColor": "#F0E0E0",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/Facet/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.12"
+    },
+    {
+      "appID": "com.huami.wclab",
+      "title": "WCLab 2.0.6 · 31 Dec 2026",
+      "identifier": "WCLab-release-v2.0.6",
+      "caption": "WCLab 2.0.6 is available.",
+      "date": "2026-12-31T08:22:18Z",
+      "tintColor": "#00C060",
+      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.6"
     },
     {
       "appID": "dev.infinityf4p.tiebapure",
@@ -1068,17 +1079,6 @@
       "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/LiLite/images/news.png",
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.80"
-    },
-    {
-      "appID": "com.huami.wclab",
-      "title": "WCLab 2.0.5 · 16 Dec 2026",
-      "identifier": "WCLab-release-v2.0.5",
-      "caption": "WCLab 2.0.5 is available.",
-      "date": "2026-12-16T08:43:18Z",
-      "tintColor": "#00C060",
-      "imageURL": "https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     {
       "appID": "sb.moe.kumone-ios",
