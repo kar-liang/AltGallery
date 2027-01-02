@@ -16,11 +16,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "3.81",
-          "date": "2027-01-02T03:32:18Z",
-          "localizedDescription": "## 3.81 (build 217)\n\n- 阅读界面长按翻译按钮改选本部识别语言（3.80 做成了翻译语言，更正）：按部记忆，换语言清当前章缓存重认重翻；识别语言新增西班牙语；翻译目标语言只保留中文（简/繁）。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.81 · 构建号见包内 Info.plist\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.81/MangaDock.ipa",
-          "size": 34671075,
+          "version": "3.82",
+          "date": "2027-01-02T09:59:59Z",
+          "localizedDescription": "## 3.82 (build 218)\n\n- 隐私书架漫画照常记录阅读进度，详情页不再显示「加入书架」。\n- 已下载章节快速滑动偶发加载失败自动重试，失败页滚回来重新加载。\n- 资源库本地文件与导入漫画点不动修复。\n- 翻译大模型接口可添加多套配置，翻译用选中的那套（旧配置自动迁为第一套）。\n\n\n---\n\n**安装**：下载 `MangaDock.ipa`，用 SideStore / AltStore / LiveContainer 侧载。要求 iOS 18+。\n\n```\n版本 3.82 · 构建号见包内 Info.plist\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kar-liang/MangaDock/releases/download/v3.82/MangaDock.ipa",
+          "size": 34692823,
           "minOSVersion": "18.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.karliang.mangadock",
-      "title": "漫画坞 3.81 · 02 Jan 2027",
-      "identifier": "漫画坞-release-v3.81",
-      "caption": "漫画坞 3.81 is available.",
-      "date": "2027-01-02T03:32:18Z",
+      "title": "漫画坞 3.82 · 02 Jan 2027",
+      "identifier": "漫画坞-release-v3.82",
+      "caption": "漫画坞 3.82 is available.",
+      "date": "2027-01-02T09:59:59Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kar-liang/AltGallery/refs/heads/master/apps/MangaDock/images/news.png",
       "notify": true,
-      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.81"
+      "url": "https://github.com/kar-liang/MangaDock/releases/tag/v3.82"
     }
   ]
 }
